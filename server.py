@@ -26,7 +26,7 @@ if BASE_DIR not in sys.path:
 
 from fastapi import FastAPI, HTTPException, Request, Response
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import StreamingResponse, JSONResponse, FileResponse
+from fastapi.responses import StreamingResponse, JSONResponse, FileResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
@@ -53,17 +53,34 @@ gemini_client = GeminiClient(api_key=API_KEY)
 
 EDUPREP_PORT = int(os.environ.get("EDUPREP_PORT", 8001))
 _eduprep_proc = None
+_eduprep_mounted = False
 
 def _find_eduprep_dir() -> Optional[str]:
     candidates = [
-        r"C:\Users\Admin\Downloads\pep\eduprep_app",
+        os.path.join(BASE_DIR, "EduPrep_App"),
         os.path.join(BASE_DIR, "eduprep_app"),
+        os.path.join(os.path.dirname(BASE_DIR), "EduPrep_App"),
+        os.path.join(os.path.dirname(BASE_DIR), "eduprep_app"),
+        r"C:\Users\Admin\Downloads\pep\eduprep_app",
         os.path.join(os.path.dirname(BASE_DIR), "pep", "eduprep_app"),
     ]
     for path in candidates:
         if os.path.isdir(path) and os.path.isfile(os.path.join(path, "app", "main.py")):
             return path
     return None
+
+def _try_load_eduprep_asgi():
+    eduprep_dir = _find_eduprep_dir()
+    if not eduprep_dir:
+        return None
+    try:
+        if eduprep_dir not in sys.path:
+            sys.path.append(eduprep_dir)
+        from app.main import app as eduprep_subapp
+        return eduprep_subapp
+    except Exception as e:
+        print(f"[EduPrep] Could not mount in-process subapp from {eduprep_dir}: {e}")
+        return None
 
 def _is_port_open(host: str, port: int) -> bool:
     import socket
@@ -318,20 +335,44 @@ def api_run_code(req: RunCodeRequest):
 
 @app.get("/api/eduprep-status")
 def api_eduprep_status():
+    if _eduprep_mounted:
+        return {
+            "running": True,
+            "mounted": True,
+            "url": "/eduprep/",
+            "dir": _find_eduprep_dir(),
+        }
     return {
         "running": _is_port_open("127.0.0.1", EDUPREP_PORT),
+        "mounted": False,
         "url": f"http://127.0.0.1:{EDUPREP_PORT}",
         "dir": _find_eduprep_dir(),
     }
 
 @app.post("/api/launch-eduprep")
 def api_launch_eduprep():
+    if _eduprep_mounted:
+        return {
+            "ok": True,
+            "mounted": True,
+            "url": "/eduprep/",
+            "dir": _find_eduprep_dir(),
+        }
     ok = _ensure_eduprep_running(wait_seconds=4.0)
     return {
         "ok": ok,
+        "mounted": False,
         "url": f"http://127.0.0.1:{EDUPREP_PORT}",
         "dir": _find_eduprep_dir(),
     }
+
+_eduprep_subapp = _try_load_eduprep_asgi()
+if _eduprep_subapp is not None:
+    @app.get("/eduprep")
+    def redirect_eduprep_slash():
+        return RedirectResponse(url="/eduprep/")
+    app.mount("/eduprep", _eduprep_subapp)
+    _eduprep_mounted = True
 
 @app.get("/logo.jpg")
 def get_logo():

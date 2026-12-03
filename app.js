@@ -494,7 +494,11 @@ async function openEduPrepApp() {
     const res = await fetch('/api/launch-eduprep', { method: 'POST' });
     if (res.ok) {
       const data = await res.json();
-      if (data.url) baseUrl = data.url.replace('127.0.0.1', eduprepHost);
+      if (data.url) {
+        baseUrl = data.url.startsWith('/')
+          ? `${window.location.origin}${data.url}`
+          : data.url.replace('127.0.0.1', eduprepHost);
+      }
       launchedOk = !!data.ok;
     }
   } catch (e) {}
@@ -511,7 +515,8 @@ async function openEduPrepApp() {
     if (currentUser && typeof currentUser.getIdToken === 'function') {
       const idToken = await currentUser.getIdToken();
       if (idToken) {
-        targetUrl = `${baseUrl}/#sso_token=${encodeURIComponent(idToken)}`;
+        const cleanBase = baseUrl.endsWith('/') ? baseUrl : `${baseUrl}/`;
+        targetUrl = `${cleanBase}#sso_token=${encodeURIComponent(idToken)}`;
       }
     }
   } catch (e) {}

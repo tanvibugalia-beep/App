@@ -11,6 +11,8 @@ const state = {
   adminEmail: null,
 };
 
+const BASE_PATH = window.location.pathname.startsWith("/eduprep") ? "/eduprep" : "";
+
 const $ = (id) => document.getElementById(id);
 
 function showToast(msg) {
@@ -29,8 +31,9 @@ function escapeHtml(str) {
 }
 
 async function api(url, options = {}) {
+  const fullUrl = url.startsWith("/") && BASE_PATH ? `${BASE_PATH}${url}` : url;
   const headers = options.body instanceof FormData ? { ...(options.headers || {}) } : { "Content-Type": "application/json", ...(options.headers || {}) };
-  const res = await fetch(url, { headers, ...options });
+  const res = await fetch(fullUrl, { headers, ...options });
   if (!res.ok) {
     let msg = `Request failed (${res.status})`;
     try {
@@ -643,7 +646,7 @@ async function renderFiles(main) {
           </div>
           <h3 style="margin:10px 0 4px;">${escapeHtml(f.title)}</h3>
           <p class="muted" style="margin:0 0 12px;">${escapeHtml(f.description || f.filename)}</p>
-          <a class="btn btn-primary btn-sm" href="/api/files/${f.id}/download" download="${escapeHtml(f.filename)}">⬇ Download File</a>
+          <a class="btn btn-primary btn-sm" href="${BASE_PATH}/api/files/${f.id}/download" download="${escapeHtml(f.filename)}">⬇ Download File</a>
         </div>`
         )
         .join("")}</div>`
