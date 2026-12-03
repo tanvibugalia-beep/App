@@ -1,0 +1,1906 @@
+{
+  "classes": [
+    {
+      "id": "class_10",
+      "displayName": "Class 10",
+      "levelTag": "Secondary Board",
+      "description": "Board Exam Prep: Science, Math, Social Science & English"
+    },
+    {
+      "id": "class_11",
+      "displayName": "Class 11",
+      "levelTag": "Senior Secondary",
+      "description": "Core Foundations: Physics, Chemistry, Math & Biology"
+    },
+    {
+      "id": "class_12",
+      "displayName": "Class 12",
+      "levelTag": "Senior Board & Entrances",
+      "description": "Board Excellence & Competitive Exam Readiness"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "c10_science",
+      "classLevel": "class_10",
+      "name": "Science",
+      "code": "SCI-086",
+      "description": "Physics, Chemistry & Biology - Chemical Reactions, Electricity, Life Processes, Light",
+      "chapterCount": 4,
+      "accentColorHex": "#2563EB",
+      "iconCategory": "science"
+    },
+    {
+      "id": "c10_math",
+      "classLevel": "class_10",
+      "name": "Mathematics",
+      "code": "MATH-041",
+      "description": "Algebra, Trigonometry, Geometry, Coordinate Geometry & Statistics",
+      "chapterCount": 3,
+      "accentColorHex": "#D97706",
+      "iconCategory": "math"
+    },
+    {
+      "id": "c10_social",
+      "classLevel": "class_10",
+      "name": "Social Science",
+      "code": "SST-087",
+      "description": "History, Geography, Democratic Politics & Economics",
+      "chapterCount": 2,
+      "accentColorHex": "#059669",
+      "iconCategory": "social"
+    },
+    {
+      "id": "c10_english",
+      "classLevel": "class_10",
+      "name": "English Language",
+      "code": "ENG-184",
+      "description": "Grammar, Reading Comprehension, First Flight & Footprints without Feet",
+      "chapterCount": 2,
+      "accentColorHex": "#7C3AED",
+      "iconCategory": "english"
+    },
+    {
+      "id": "c11_physics",
+      "classLevel": "class_11",
+      "name": "Physics",
+      "code": "PHY-042",
+      "description": "Kinematics, Laws of Motion, Work Power & Energy, Gravitation, Thermodynamics",
+      "chapterCount": 4,
+      "accentColorHex": "#0284C7",
+      "iconCategory": "physics"
+    },
+    {
+      "id": "c11_chemistry",
+      "classLevel": "class_11",
+      "name": "Chemistry",
+      "code": "CHEM-043",
+      "description": "Atomic Structure, Chemical Bonding, Thermodynamics, Equilibrium, Organic Basics",
+      "chapterCount": 4,
+      "accentColorHex": "#7C3AED",
+      "iconCategory": "chemistry"
+    },
+    {
+      "id": "c11_math",
+      "classLevel": "class_11",
+      "name": "Mathematics",
+      "code": "MATH-041",
+      "description": "Sets, Trigonometric Functions, Complex Numbers, Permutations, Limits & Derivatives",
+      "chapterCount": 3,
+      "accentColorHex": "#EA580C",
+      "iconCategory": "math"
+    },
+    {
+      "id": "c11_biology",
+      "classLevel": "class_11",
+      "name": "Biology",
+      "code": "BIO-044",
+      "description": "Cell Biology, Biomolecules, Plant Physiology, Human Physiology",
+      "chapterCount": 3,
+      "accentColorHex": "#16A34A",
+      "iconCategory": "biology"
+    },
+    {
+      "id": "c12_physics",
+      "classLevel": "class_12",
+      "name": "Physics",
+      "code": "PHY-042",
+      "description": "Electrostatics, Current Electricity, Magnetism, Optics, Modern Physics & Semiconductors",
+      "chapterCount": 5,
+      "accentColorHex": "#1D4ED8",
+      "iconCategory": "physics"
+    },
+    {
+      "id": "c12_chemistry",
+      "classLevel": "class_12",
+      "name": "Chemistry",
+      "code": "CHEM-043",
+      "description": "Solutions, Electrochemistry, Kinetics, Coordination Compounds, Organic Aldehydes & Amines",
+      "chapterCount": 4,
+      "accentColorHex": "#9333EA",
+      "iconCategory": "chemistry"
+    },
+    {
+      "id": "c12_math",
+      "classLevel": "class_12",
+      "name": "Mathematics",
+      "code": "MATH-041",
+      "description": "Calculus (Integrals & Derivatives), Matrices, Determinants, Vectors, 3D Geometry & Probability",
+      "chapterCount": 5,
+      "accentColorHex": "#D97706",
+      "iconCategory": "math"
+    },
+    {
+      "id": "c12_biology",
+      "classLevel": "class_12",
+      "name": "Biology",
+      "code": "BIO-044",
+      "description": "Reproduction, Genetics, Molecular Inheritance, Biotechnology & Ecology",
+      "chapterCount": 3,
+      "accentColorHex": "#15803D",
+      "iconCategory": "biology"
+    },
+    {
+      "id": "c12_cs",
+      "classLevel": "class_12",
+      "name": "Computer Science",
+      "code": "CS-083",
+      "description": "Python Data Structures, SQL Database Queries, Computer Networks & Cyber Ethics",
+      "chapterCount": 3,
+      "accentColorHex": "#0F766E",
+      "iconCategory": "computer"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "c10_sci_ch1",
+      "subjectId": "c10_science",
+      "classLevel": "class_10",
+      "chapterNumber": 1,
+      "title": "Chemical Reactions & Equations",
+      "subtitle": "Balancing, Types of Reactions, Redox & Corrosion",
+      "summary": "Master chemical equations, combination, decomposition, displacement, double displacement, oxidation-reduction, and rancidity.",
+      "estimatedReadMinutes": 14,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c10_sci_ch2",
+      "subjectId": "c10_science",
+      "classLevel": "class_10",
+      "chapterNumber": 6,
+      "title": "Life Processes",
+      "subtitle": "Nutrition, Respiration, Transportation & Excretion",
+      "summary": "Understand autotrophic/heterotrophic nutrition, aerobic vs anaerobic respiration, human circulatory system, nephron structure & function.",
+      "estimatedReadMinutes": 18,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c10_sci_ch3",
+      "subjectId": "c10_science",
+      "classLevel": "class_10",
+      "chapterNumber": 10,
+      "title": "Light: Reflection & Refraction",
+      "subtitle": "Mirrors, Lenses, Ray Diagrams & Power",
+      "summary": "Derivations, sign convention, mirror formula, lens formula, magnification, and refractive index problem solving.",
+      "estimatedReadMinutes": 20,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c10_sci_ch4",
+      "subjectId": "c10_science",
+      "classLevel": "class_10",
+      "chapterNumber": 12,
+      "title": "Electricity",
+      "subtitle": "Ohm's Law, Resistance in Series/Parallel & Heating Effect",
+      "summary": "Electric current, potential difference, factors affecting resistance, series vs parallel circuits, and Joule's law of heating.",
+      "estimatedReadMinutes": 16,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c10_math_ch1",
+      "subjectId": "c10_math",
+      "classLevel": "class_10",
+      "chapterNumber": 4,
+      "title": "Quadratic Equations",
+      "subtitle": "Roots, Factorisation, Quadratic Formula & Nature of Roots",
+      "summary": "Standard form ax² + bx + c = 0, discriminant D = b² - 4ac, real and equal roots, and word problems on speed, time, and geometry.",
+      "estimatedReadMinutes": 15,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c10_math_ch2",
+      "subjectId": "c10_math",
+      "classLevel": "class_10",
+      "chapterNumber": 8,
+      "title": "Introduction to Trigonometry",
+      "subtitle": "Trig Ratios, Standard Angles & Trigonometric Identities",
+      "summary": "Definitions of sin, cos, tan, cot, sec, cosec; values at 0°, 30°, 45°, 60°, 90°; proofs of sin²θ + cos²θ = 1.",
+      "estimatedReadMinutes": 18,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c10_math_ch3",
+      "subjectId": "c10_math",
+      "classLevel": "class_10",
+      "chapterNumber": 5,
+      "title": "Arithmetic Progressions",
+      "subtitle": "nth Term, Common Difference & Sum of n Terms",
+      "summary": "Formulas an = a + (n-1)d and Sn = n/2[2a + (n-1)d], word problems on daily savings, ladder rungs, and production.",
+      "estimatedReadMinutes": 14,
+      "totalQuestions": 6,
+      "highYieldRating": 4
+    },
+    {
+      "id": "c10_sst_ch1",
+      "subjectId": "c10_social",
+      "classLevel": "class_10",
+      "chapterNumber": 1,
+      "title": "Power Sharing (Civics)",
+      "subtitle": "Belgium vs Sri Lanka Model & Forms of Power Sharing",
+      "summary": "Majoritarianism in Sri Lanka vs accommodation in Belgium. Horizontal vs vertical division of powers, coalition governments.",
+      "estimatedReadMinutes": 12,
+      "totalQuestions": 5,
+      "highYieldRating": 4
+    },
+    {
+      "id": "c10_sst_ch2",
+      "subjectId": "c10_social",
+      "classLevel": "class_10",
+      "chapterNumber": 2,
+      "title": "Sectors of Indian Economy (Economics)",
+      "subtitle": "Primary, Secondary, Tertiary & Organized vs Unorganized",
+      "summary": "Gross Domestic Product (GDP) contribution, disguised unemployment in agriculture, and the rise of the tertiary service sector.",
+      "estimatedReadMinutes": 14,
+      "totalQuestions": 5,
+      "highYieldRating": 4
+    },
+    {
+      "id": "c10_eng_ch1",
+      "subjectId": "c10_english",
+      "classLevel": "class_10",
+      "chapterNumber": 1,
+      "title": "First Flight: A Letter to God",
+      "subtitle": "Theme, Lencho's Character & Irony",
+      "summary": "Detailed analysis of Lencho's unshakeable faith in God, devastation caused by hailstorm, the postmaster's kindness, and the irony of the ending.",
+      "estimatedReadMinutes": 10,
+      "totalQuestions": 5,
+      "highYieldRating": 4
+    },
+    {
+      "id": "c10_eng_ch2",
+      "subjectId": "c10_english",
+      "classLevel": "class_10",
+      "chapterNumber": 2,
+      "title": "Applied Grammar: Tenses & Modals",
+      "subtitle": "Subject-Verb Concord, Reported Speech & Error Correction",
+      "summary": "Rules of direct to indirect speech, modal verbs (must, should, ought to), and error detection patterns asked in board exams.",
+      "estimatedReadMinutes": 15,
+      "totalQuestions": 5,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c11_phy_ch1",
+      "subjectId": "c11_physics",
+      "classLevel": "class_11",
+      "chapterNumber": 3,
+      "title": "Motion in a Straight Line",
+      "subtitle": "Kinematic Equations, Calculus Method & Relative Velocity",
+      "summary": "Position-time graphs, velocity-time graphs, derivation of equations of motion by calculus, free fall under gravity.",
+      "estimatedReadMinutes": 16,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c11_phy_ch2",
+      "subjectId": "c11_physics",
+      "classLevel": "class_11",
+      "chapterNumber": 5,
+      "title": "Laws of Motion",
+      "subtitle": "Newton's Laws, Momentum, Friction & Banking of Roads",
+      "summary": "Inertia, impulse-momentum theorem, static vs kinetic friction, angle of repose, and dynamics of uniform circular motion on banked roads.",
+      "estimatedReadMinutes": 20,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c11_phy_ch3",
+      "subjectId": "c11_physics",
+      "classLevel": "class_11",
+      "chapterNumber": 6,
+      "title": "Work, Energy and Power",
+      "subtitle": "Work-Energy Theorem, Conservative Forces & Collisions",
+      "summary": "Scalar product of vectors, potential energy of a spring, conservation of mechanical energy, elastic vs inelastic collisions in 1D and 2D.",
+      "estimatedReadMinutes": 18,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c11_phy_ch4",
+      "subjectId": "c11_physics",
+      "classLevel": "class_11",
+      "chapterNumber": 12,
+      "title": "Thermodynamics",
+      "subtitle": "Zeroth, First & Second Laws, Carnot Engine & Specific Heat",
+      "summary": "Internal energy, work done in isothermal vs adiabatic expansion, Cp - Cv = R (Mayer's relation), reversible and irreversible processes.",
+      "estimatedReadMinutes": 22,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c11_chem_ch1",
+      "subjectId": "c11_chemistry",
+      "classLevel": "class_11",
+      "chapterNumber": 2,
+      "title": "Structure of Atom",
+      "subtitle": "Bohr's Model, De Broglie, Heisenberg & Quantum Numbers",
+      "summary": "Rydberg formula, dual nature of matter, Heisenberg uncertainty principle, quantum numbers (n, l, m, s), Hund's rule, and Pauli's exclusion principle.",
+      "estimatedReadMinutes": 20,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c11_chem_ch2",
+      "subjectId": "c11_chemistry",
+      "classLevel": "class_11",
+      "chapterNumber": 4,
+      "title": "Chemical Bonding & Molecular Structure",
+      "subtitle": "VSEPR Theory, Hybridisation & Molecular Orbital Theory",
+      "summary": "Lewis structures, dipole moments, sp, sp², sp³ hybridisation, shapes of molecules (NH₃, H₂O, PCl₅, SF₆), bonding and antibonding MOs.",
+      "estimatedReadMinutes": 22,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c11_chem_ch3",
+      "subjectId": "c11_chemistry",
+      "classLevel": "class_11",
+      "chapterNumber": 12,
+      "title": "Organic Chemistry: Some Basic Principles",
+      "subtitle": "IUPAC Nomenclature, Inductive/Mesomeric Effects & Hyperconjugation",
+      "summary": "IUPAC rules for branched chains and functional groups, carbocations, carbanions, free radicals stability, resonance, and electrophiles vs nucleophiles.",
+      "estimatedReadMinutes": 24,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c11_math_ch1",
+      "subjectId": "c11_math",
+      "classLevel": "class_11",
+      "chapterNumber": 3,
+      "title": "Trigonometric Functions",
+      "subtitle": "Radian Measure, Compound Angles & Transformations",
+      "summary": "Signs of trigonometric functions in four quadrants, sum and difference formulas sin(A±B), cos(A±B), double and triple angle identities.",
+      "estimatedReadMinutes": 18,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c11_math_ch2",
+      "subjectId": "c11_math",
+      "classLevel": "class_11",
+      "chapterNumber": 13,
+      "title": "Limits and Derivatives",
+      "subtitle": "Intuitive Limits, Standard Limits & First Principle Derivative",
+      "summary": "lim (x->a) (xⁿ - aⁿ)/(x - a) = n·aⁿ⁻¹, lim (x->0) (sin x)/x = 1, product rule, quotient rule, and differentiation from first principles.",
+      "estimatedReadMinutes": 20,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c11_bio_ch1",
+      "subjectId": "c11_biology",
+      "classLevel": "class_11",
+      "chapterNumber": 8,
+      "title": "Cell: The Unit of Life",
+      "subtitle": "Prokaryotic vs Eukaryotic Cells, Organelles & Endomembrane System",
+      "summary": "Fluid mosaic model of plasma membrane, mitochondria (powerhouse), chloroplast structure, ribosomes (70S vs 80S), nucleus and chromosomes.",
+      "estimatedReadMinutes": 18,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c11_bio_ch2",
+      "subjectId": "c11_biology",
+      "classLevel": "class_11",
+      "chapterNumber": 9,
+      "title": "Biomolecules",
+      "subtitle": "Carbohydrates, Amino Acids, Proteins & Enzyme Kinetics",
+      "summary": "Primary, secondary, tertiary, quaternary structures of proteins, peptide bond, phosphodiester bond, enzyme action (activation energy & Michaelis-Menten).",
+      "estimatedReadMinutes": 16,
+      "totalQuestions": 6,
+      "highYieldRating": 4
+    },
+    {
+      "id": "c12_phy_ch1",
+      "subjectId": "c12_physics",
+      "classLevel": "class_12",
+      "chapterNumber": 1,
+      "title": "Electric Charges and Fields",
+      "subtitle": "Coulomb's Law, Electric Dipole & Gauss's Theorem Applications",
+      "summary": "Quantization of charge, superposition principle, dipole field on axial/equatorial lines, torque on dipole, flux and Gauss's Law derivations for wire, sheet, and sphere.",
+      "estimatedReadMinutes": 22,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c12_phy_ch2",
+      "subjectId": "c12_physics",
+      "classLevel": "class_12",
+      "chapterNumber": 2,
+      "title": "Electrostatic Potential & Capacitance",
+      "subtitle": "Equipotential Surfaces, Parallel Plate Capacitor & Dielectric Insertion",
+      "summary": "Potential due to point charge & dipole, energy stored in capacitor (U = 1/2 CV²), combination of capacitors, effect of dielectric slab on capacitance and electric field.",
+      "estimatedReadMinutes": 20,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c12_phy_ch3",
+      "subjectId": "c12_physics",
+      "classLevel": "class_12",
+      "chapterNumber": 3,
+      "title": "Current Electricity",
+      "subtitle": "Drift Velocity, Kirchhoff's Laws & Wheatstone Bridge",
+      "summary": "Relation between I and vd, temperature dependence of resistance, internal resistance and EMF of cell, Kirchhoff's junction and loop rules with bridge balance condition.",
+      "estimatedReadMinutes": 18,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c12_phy_ch4",
+      "subjectId": "c12_physics",
+      "classLevel": "class_12",
+      "chapterNumber": 9,
+      "title": "Ray Optics and Optical Instruments",
+      "subtitle": "Lens Maker's Formula, Prism Deviation, Microscope & Telescope",
+      "summary": "Refraction at spherical surfaces, lens maker formula, angle of minimum deviation, compound microscope and astronomical telescope magnification formulas.",
+      "estimatedReadMinutes": 24,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c12_phy_ch5",
+      "subjectId": "c12_physics",
+      "classLevel": "class_12",
+      "chapterNumber": 14,
+      "title": "Semiconductor Electronics",
+      "subtitle": "p-n Junction Diode, Rectifiers & Energy Bands",
+      "summary": "Valence and conduction bands in metals, insulators, semiconductors. Intrinsic vs extrinsic semiconductors (n-type and p-type), half-wave and full-wave rectifiers.",
+      "estimatedReadMinutes": 18,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c12_chem_ch1",
+      "subjectId": "c12_chemistry",
+      "classLevel": "class_12",
+      "chapterNumber": 1,
+      "title": "Solutions",
+      "subtitle": "Raoult's Law, Colligative Properties & Van't Hoff Factor",
+      "summary": "Molarity, Molality, Henry's Law, ideal vs non-ideal solutions with positive/negative deviations, relative lowering of vapor pressure, elevation of boiling point, depression of freezing point, osmotic pressure, and abnormal molar masses (i).",
+      "estimatedReadMinutes": 22,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c12_chem_ch2",
+      "subjectId": "c12_chemistry",
+      "classLevel": "class_12",
+      "chapterNumber": 2,
+      "title": "Electrochemistry",
+      "subtitle": "Nernst Equation, Kohlrausch's Law & Galvanic Cells",
+      "summary": "Standard electrode potential, electrochemical series, Nernst equation for EMF of cell, molar conductivity, Kohlrausch's law of independent migration of ions, Faraday's laws of electrolysis, and fuel cells.",
+      "estimatedReadMinutes": 24,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c12_chem_ch3",
+      "subjectId": "c12_chemistry",
+      "classLevel": "class_12",
+      "chapterNumber": 3,
+      "title": "Chemical Kinetics",
+      "subtitle": "Rate Law, Integrated Rate Equations & Arrhenius Equation",
+      "summary": "Order vs molecularity of reaction, integrated rate expressions for zero and first order reactions, half-life (t1/2), pseudo-first order reactions, temperature dependence of rate constant, and activation energy.",
+      "estimatedReadMinutes": 20,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c12_chem_ch4",
+      "subjectId": "c12_chemistry",
+      "classLevel": "class_12",
+      "chapterNumber": 8,
+      "title": "Aldehydes, Ketones & Carboxylic Acids",
+      "subtitle": "Named Reactions: Aldol, Cannizzaro, Clemmensen & Tollens Test",
+      "summary": "Nucleophilic addition reactions of carbonyl group, Tollens' test, Fehling's test, haloform test, Aldol condensation, Cannizzaro reaction, Hell-Volhard-Zelinsky (HVZ) reaction, and acidity comparison of carboxylic acids.",
+      "estimatedReadMinutes": 26,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c12_math_ch1",
+      "subjectId": "c12_math",
+      "classLevel": "class_12",
+      "chapterNumber": 3,
+      "title": "Matrices and Determinants",
+      "subtitle": "Inverse of Matrix, Adjoint & Solving System of Equations",
+      "summary": "Matrix multiplication, symmetric and skew-symmetric matrices, properties of determinants, adjoint of a square matrix, inverse formula A⁻¹ = (adj A) / |A|, and Matrix Method for solving systems of linear equations.",
+      "estimatedReadMinutes": 20,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c12_math_ch2",
+      "subjectId": "c12_math",
+      "classLevel": "class_12",
+      "chapterNumber": 5,
+      "title": "Continuity and Differentiability",
+      "subtitle": "Chain Rule, Logarithmic Differentiation & Mean Value Theorems",
+      "summary": "Definition of continuity at a point, differentiability, derivatives of implicit functions and inverse trigonometric functions, logarithmic differentiation (y = u^v), and higher order derivatives d²y/dx².",
+      "estimatedReadMinutes": 22,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c12_math_ch3",
+      "subjectId": "c12_math",
+      "classLevel": "class_12",
+      "chapterNumber": 7,
+      "title": "Integrals (Definite & Indefinite)",
+      "subtitle": "Substitution, Partial Fractions, By Parts & Definite Properties",
+      "summary": "Standard integrals, integration by substitution, integration by parts (ILATE rule), integration using partial fractions, fundamental theorem of calculus, and key definite integral properties (King's Property).",
+      "estimatedReadMinutes": 28,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c12_bio_ch1",
+      "subjectId": "c12_biology",
+      "classLevel": "class_12",
+      "chapterNumber": 2,
+      "title": "Sexual Reproduction in Flowering Plants",
+      "subtitle": "Microsporogenesis, Megasporogenesis & Double Fertilisation",
+      "summary": "Structure of stamen and anther, pollen grain development, structure of pistil and ovule (megasporangium), pollination agents and outbreeding devices, double fertilisation (syngamy + triple fusion), and endosperm development.",
+      "estimatedReadMinutes": 20,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    },
+    {
+      "id": "c12_cs_ch1",
+      "subjectId": "c12_cs",
+      "classLevel": "class_12",
+      "chapterNumber": 2,
+      "title": "SQL Database Management",
+      "subtitle": "DDL, DML, Aggregate Functions & Table Joins",
+      "summary": "CREATE, ALTER, DROP, SELECT, INSERT, UPDATE, DELETE commands. Aggregate functions (COUNT, SUM, AVG, MIN, MAX), GROUP BY, HAVING, and Equi-joins across multiple tables in MySQL.",
+      "estimatedReadMinutes": 18,
+      "totalQuestions": 6,
+      "highYieldRating": 5
+    }
+  ],
+  "notes": {
+    "c10_sci_ch4": {
+      "chapterId": "chapterId",
+      "overview": "Electricity is one of the highest-weightage physics chapters in Class 10 Board exams. It connects fundamental electrostatics concepts with practical circuits, resistance configurations, and thermal dissipation.",
+      "keyConcepts": [
+        {
+          "title": "Electric Current & Potential Difference",
+          "explanation": "Current (I) is the rate of flow of electric charges: I = Q / t (Amperes). Potential Difference (V) between two points is the work done per unit charge: V = W / Q (Volts).",
+          "keyPoints": [
+            "1 Ampere = 1 Coulomb per 1 second (1 A = 1 C/s)",
+            "Ammeter has very low resistance and is ALWAYS connected in series",
+            "Voltmeter has very high resistance and is ALWAYS connected in parallel across the device"
+          ],
+          "keyFormula": "I = Q / t,  V = W / Q",
+          "examImportance": "Essential - Asked in 1-2 mark questions and numericals"
+        },
+        {
+          "title": "Ohm's Law & Factors Affecting Resistance",
+          "explanation": "At constant temperature, current flowing through a metallic conductor is directly proportional to the potential difference across its ends: V ∝ I => V = I·R.",
+          "keyPoints": [
+            "Resistance depends directly on length (R ∝ l), inversely on area of cross-section (R ∝ 1/A), and on nature of material and temperature",
+            "Resistivity ρ = R·A / l. Unit of resistivity is Ohm-meter (Ω·m)",
+            "Metals and alloys have low resistivity (10⁻⁸ to 10⁻⁶ Ω·m); insulators have high resistivity (10¹² to 10¹⁷ Ω·m)",
+            "Alloys do not oxidize (burn) readily at high temperatures, hence used in heating elements"
+          ],
+          "keyFormula": "V = I·R,  R = ρ·(l / A)",
+          "examImportance": "Very High - Appears every year in board exams"
+        },
+        {
+          "title": "Series vs Parallel Resistor Combinations",
+          "explanation": "In series: current is identical through each resistor, total voltage V = V₁ + V₂ + V₃, Req = R₁ + R₂ + R₃. In parallel: voltage across each branch is identical, total current I = I₁ + I₂ + I₃, 1/Req = 1/R₁ + 1/R₂ + 1/R₃.",
+          "keyPoints": [
+            "Parallel circuit advantage in household: if one appliance fails, others continue working; each appliance receives full supply voltage",
+            "In parallel, overall equivalent resistance is smaller than the smallest individual resistor"
+          ],
+          "keyFormula": "Series: Req = R1 + R2 + ... | Parallel: 1/Req = 1/R1 + 1/R2 + ...",
+          "examImportance": "Crucial - 3 to 5 mark circuit numericals"
+        },
+        {
+          "title": "Joule's Law of Heating & Electrical Power",
+          "explanation": "Heat produced in a resistor is directly proportional to square of current, resistance, and time: H = I²·R·t. Power P = V·I = I²·R = V² / R. Commercial unit of electric energy is kWh (1 kWh = 3.6 × 10⁶ Joules).",
+          "keyPoints": [
+            "Electric fuse is a safety wire made of lead-tin alloy having low melting point",
+            "Commercial unit: 1 Unit = 1 kWh = 3,600,000 J"
+          ],
+          "keyFormula": "H = I²·R·t,  P = V·I = V²/R,  1 kWh = 3.6 × 10⁶ J",
+          "examImportance": "High - Guaranteed numerical on bill calculation or heat"
+        }
+      ],
+      "mindMapSummary": [
+        "Charge (Q = n·e, e = 1.6×10⁻¹⁹ C) -> Current (I = Q/t) -> Measured by Ammeter in series",
+        "Potential Diff (V = W/Q) -> Measured by Voltmeter in parallel",
+        "Ohm's Law: V = IR -> R = ρ·l/A (ρ is independent of dimensions, depends only on material & temp)",
+        "Equivalent Resistance: Series adds directly (Req > Rmax), Parallel adds reciprocals (Req < Rmin)",
+        "Heating & Power: H = I²Rt = VIt = (V²/R)t; Fuse wire prevents overload via melting"
+      ],
+      "formulas": [
+        {
+          "id": "f_c10_el_1",
+          "subjectId": "c10_science",
+          "chapterId": "c10_sci_ch4",
+          "chapterTitle": "Electricity",
+          "name": "Electric Current",
+          "formulaText": "I = Q / t = n·e / t",
+          "whereTerms": "I = Current (A), Q = Charge (C), t = time (s), n = number of electrons",
+          "applicationNote": "Use to find electron flow rate in wires"
+        },
+        {
+          "id": "f_c10_el_2",
+          "subjectId": "c10_science",
+          "chapterId": "c10_sci_ch4",
+          "chapterTitle": "Electricity",
+          "name": "Ohm's Law & Resistance",
+          "formulaText": "V = I·R,  R = ρ·l / A",
+          "whereTerms": "V = Voltage (V), I = Current (A), R = Resistance (Ω), ρ = Resistivity (Ω·m)",
+          "applicationNote": "Linear conductor calculations at constant temperature"
+        },
+        {
+          "id": "f_c10_el_3",
+          "subjectId": "c10_science",
+          "chapterId": "c10_sci_ch4",
+          "chapterTitle": "Electricity",
+          "name": "Resistors in Parallel",
+          "formulaText": "1 / Req = 1/R₁ + 1/R₂ + 1/R₃",
+          "whereTerms": "Req = Equivalent parallel resistance",
+          "applicationNote": "Crucial for calculating household branch loads"
+        },
+        {
+          "id": "f_c10_el_4",
+          "subjectId": "c10_science",
+          "chapterId": "c10_sci_ch4",
+          "chapterTitle": "Electricity",
+          "name": "Joule's Heating Law",
+          "formulaText": "H = I²·R·t",
+          "whereTerms": "H = Heat (Joules), I = Current (A), R = Resistance (Ω), t = Time (s)",
+          "applicationNote": "Used for electric irons, toasters, and heaters"
+        }
+      ],
+      "derivationsAndDiagrams": [
+        {
+          "title": "Derivation of Equivalent Resistance in Parallel (1/Req = 1/R₁ + 1/R₂ + 1/R₃)",
+          "steps": [
+            "Let three resistors R₁, R₂, R₃ be connected in parallel across potential difference V.",
+            "The total current I entering the parallel combination splits into branches: I = I₁ + I₂ + I₃.",
+            "Applying Ohm's law to each branch: I₁ = V / R₁,  I₂ = V / R₂,  I₃ = V / R₃.",
+            "Substituting: I = V/R₁ + V/R₂ + V/R₃ = V(1/R₁ + 1/R₂ + 1/R₃).",
+            "If Req is the equivalent resistance, then I = V / Req.",
+            "Therefore, V / Req = V(1/R₁ + 1/R₂ + 1/R₃)  =>  1/Req = 1/R₁ + 1/R₂ + 1/R₃."
+          ],
+          "keyTakeaway": "Always remember: in parallel, V is the same across all branches, while currents add up."
+        }
+      ],
+      "examTips": [
+        {
+          "title": "Drawing Circuit Diagrams",
+          "description": "Always indicate polarity (+ and - terminals) on the battery, ammeter, and voltmeter, and draw directional arrows on current flow (from positive to negative outside the cell).",
+          "isCommonPitfall": false
+        },
+        {
+          "title": "Commercial Energy Calculations",
+          "description": "Convert power to Kilowatts (divide Watts by 1000) and time to Hours before multiplying to find kWh units.",
+          "isCommonPitfall": false
+        },
+        {
+          "title": "Common Pitfall: Wire Stretching Problems",
+          "description": "When a wire of length l is stretched to 2l, its volume remains constant (V = A·l). So area becomes A/2. New resistance R' = ρ(2l)/(A/2) = 4R! Do not just double it.",
+          "isCommonPitfall": true
+        }
+      ]
+    },
+    "c10_math_ch1": {
+      "chapterId": "chapterId",
+      "overview": "Quadratic Equations is a core chapter forming the basis of algebra and geometry. Mastery of the quadratic formula, discriminant conditions, and converting word problems into standard forms guarantees full marks.",
+      "keyConcepts": [
+        {
+          "title": "Standard Form & Roots",
+          "explanation": "A quadratic equation in variable x is an equation of the form ax² + bx + c = 0, where a, b, c are real numbers and a ≠ 0. The values of x that satisfy this equation are called roots or zeros.",
+          "keyPoints": [
+            "Degree of equation is strictly 2",
+            "Can have at most two real roots"
+          ],
+          "keyFormula": "ax² + bx + c = 0,  a ≠ 0",
+          "examImportance": "Fundamental"
+        },
+        {
+          "title": "Discriminant & Nature of Roots",
+          "explanation": "The expression D = b² - 4ac is called the discriminant. It determines the nature of the roots without explicitly solving.",
+          "keyPoints": [
+            "If D > 0: Two distinct real roots: x = (-b ± √D) / (2a)",
+            "If D = 0: Two equal (coincident) real roots: x = -b / (2a)",
+            "If D < 0: No real roots (roots are imaginary/complex numbers)"
+          ],
+          "keyFormula": "D = b² - 4ac",
+          "examImportance": "Guaranteed 2 or 3 mark question"
+        }
+      ],
+      "mindMapSummary": [
+        "Standard Form: ax² + bx + c = 0 (a ≠ 0)",
+        "Method 1: Factorisation (Splitting the middle term)",
+        "Method 2: Quadratic Formula x = (-b ± √(b²-4ac)) / (2a)",
+        "Nature of Roots: D > 0 (Distinct real), D = 0 (Equal real roots), D < 0 (No real roots)"
+      ],
+      "formulas": [
+        {
+          "id": "f_c10_m1",
+          "subjectId": "c10_math",
+          "chapterId": "c10_math_ch1",
+          "chapterTitle": "Quadratic Equations",
+          "name": "Quadratic Formula (Sridharacharya's Rule)",
+          "formulaText": "x = (-b ± √(b² - 4ac)) / (2a)",
+          "whereTerms": "a = coeff of x², b = coeff of x, c = constant term",
+          "applicationNote": "Universal solution for any quadratic equation"
+        },
+        {
+          "id": "f_c10_m2",
+          "subjectId": "c10_math",
+          "chapterId": "c10_math_ch1",
+          "chapterTitle": "Quadratic Equations",
+          "name": "Discriminant",
+          "formulaText": "D = b² - 4ac",
+          "whereTerms": "D = Discriminant",
+          "applicationNote": "Check nature of roots condition"
+        }
+      ],
+      "derivationsAndDiagrams": [
+        {
+          "title": "Proof of Nature of Roots for Equal Roots (b² = 4ac)",
+          "steps": [
+            "Given ax² + bx + c = 0 with equal roots r and r.",
+            "Sum of roots = r + r = 2r = -b/a  =>  r = -b / (2a).",
+            "Product of roots = r·r = r² = c/a.",
+            "Substitute r: (-b / (2a))² = c/a  =>  b² / (4a²) = c/a  =>  b² = 4ac."
+          ],
+          "keyTakeaway": "Whenever a problem states 'has equal real roots', immediately set D = b² - 4ac = 0 and solve for the unknown parameter k."
+        }
+      ],
+      "examTips": [
+        {
+          "title": "Parameter 'k' Problems",
+          "description": "When finding k for which kx(x - 2) + 6 = 0 has equal roots, first expand to standard form: kx² - 2kx + 6 = 0. Here a = k, b = -2k, c = 6.",
+          "isCommonPitfall": false
+        },
+        {
+          "title": "Reject Negative Answers for Time/Distance",
+          "description": "In speed-distance-time problems, reject negative values of speed or time with a brief reason: 'Speed cannot be negative'.",
+          "isCommonPitfall": true
+        }
+      ]
+    },
+    "c11_phy_ch2": {
+      "chapterId": "chapterId",
+      "overview": "Newton's laws of motion form the bedrock of classical mechanics. Understanding vector force resolutions, free-body diagrams (FBD), friction, and circular motion dynamics is vital for both CBSE school exams and competitive tests (JEE/NEET).",
+      "keyConcepts": [
+        {
+          "title": "Newton's Second Law & Momentum",
+          "explanation": "The rate of change of linear momentum of a body is directly proportional to the applied external force: F = dp / dt = d(m·v)/dt = m·(dv/dt) = m·a (when mass is constant). Impulse J = ∫ F dt = Δp.",
+          "keyPoints": [
+            "Force is a vector quantity (SI unit: Newton, 1 N = 1 kg·m/s²)",
+            "Second law provides the quantitative definition and measurement of force",
+            "Impulse is represented by the area under a Force-Time (F-t) graph"
+          ],
+          "keyFormula": "F = m·a,  Impulse J = F_avg · Δt = p_final - p_initial",
+          "examImportance": "Essential - Involves free body diagram derivations"
+        },
+        {
+          "title": "Friction: Static, Limiting & Kinetic",
+          "explanation": "Friction opposes relative motion or impending relative motion. Static friction (fs) is self-adjusting up to a maximum value called limiting friction (fL = μs · N). Kinetic friction fk = μk · N, where μk < μs.",
+          "keyPoints": [
+            "Angle of friction λ: tan λ = μs",
+            "Angle of repose θ: tan θ = μs (angle of inclined plane at which body just begins to slide down)",
+            "Friction is non-conservative: work done against friction is dissipated as heat"
+          ],
+          "keyFormula": "f_L = μ_s · N,  f_k = μ_k · N,  tan(angle of repose) = μ_s",
+          "examImportance": "High Yield - Inclined plane numericals"
+        },
+        {
+          "title": "Banking of Curved Roads",
+          "explanation": "To prevent skidding when vehicles negotiate turns at high speeds, outer edge of the road is raised above the inner edge by an angle θ. The normal reaction N provides the required centripetal force: N sin θ = m v² / r, N cos θ = m g.",
+          "keyPoints": [
+            "Optimum speed without friction: v₀ = √(r·g·tan θ)",
+            "Maximum safe speed with friction: v_max = √[r·g·(μ + tan θ) / (1 - μ·tan θ)]"
+          ],
+          "keyFormula": "tan θ = v² / (r·g),  v_max = √[r·g·(μ + tan θ)/(1 - μ tan θ)]",
+          "examImportance": "Crucial - 5-mark derivation in annual exams"
+        }
+      ],
+      "mindMapSummary": [
+        "Newton 1st Law: Law of Inertia (no net force => state of rest or uniform motion)",
+        "Newton 2nd Law: F = dp/dt = ma; Impulse J = Δp = Area under F-t curve",
+        "Newton 3rd Law: Action & Reaction are equal, opposite, and act on DIFFERENT bodies",
+        "Friction: Self-adjusting fs ≤ μs·N; Kinetic fk = μk·N; Angle of friction = Angle of repose",
+        "Circular Motion: Centripetal force F = mv²/r; Banked track v = √(rg tan θ)"
+      ],
+      "formulas": [
+        {
+          "id": "f_c11_p1",
+          "subjectId": "c11_physics",
+          "chapterId": "c11_phy_ch2",
+          "chapterTitle": "Laws of Motion",
+          "name": "Newton's 2nd Law",
+          "formulaText": "F = m·a = dp / dt",
+          "whereTerms": "F = Force (N), m = mass (kg), a = acceleration (m/s²)",
+          "applicationNote": "Governs translational dynamics"
+        },
+        {
+          "id": "f_c11_p2",
+          "subjectId": "c11_physics",
+          "chapterId": "c11_phy_ch2",
+          "chapterTitle": "Laws of Motion",
+          "name": "Limiting Friction",
+          "formulaText": "f_limiting = μ_s · N",
+          "whereTerms": "μ_s = coefficient of static friction, N = normal reaction force",
+          "applicationNote": "Maximum threshold before slipping starts"
+        },
+        {
+          "id": "f_c11_p3",
+          "subjectId": "c11_physics",
+          "chapterId": "c11_phy_ch2",
+          "chapterTitle": "Laws of Motion",
+          "name": "Optimum Banking Speed",
+          "formulaText": "v = √(r · g · tan θ)",
+          "whereTerms": "r = radius of curvature (m), g = 9.8 m/s², θ = banking angle",
+          "applicationNote": "Speed at which no lateral friction is needed"
+        },
+        {
+          "id": "f_c11_p4",
+          "subjectId": "c11_physics",
+          "chapterId": "c11_phy_ch2",
+          "chapterTitle": "Laws of Motion",
+          "name": "Apparent Weight in Elevator",
+          "formulaText": "Accelerating Up: N = m(g + a) | Down: N = m(g - a)",
+          "whereTerms": "N = Normal force read by scale, a = acceleration",
+          "applicationNote": "Apparent heaviness vs weightlessness in elevators"
+        }
+      ],
+      "derivationsAndDiagrams": [
+        {
+          "title": "Derivation of Maximum Safe Speed on a Banked Road with Friction",
+          "steps": [
+            "Consider a vehicle of mass m on a road banked at angle θ with curvature radius r.",
+            "Forces acting: Weight mg (downward), Normal reaction N (perpendicular to road), Friction f = μN (inward along inclined road).",
+            "Resolve forces horizontally: N sin θ + f cos θ = m v² / r.",
+            "Resolve forces vertically: N cos θ - f sin θ = m g.",
+            "Substitute f = μN: N(sin θ + μ cos θ) = m v² / r, and N(cos θ - μ sin θ) = m g.",
+            "Dividing both equations: (sin θ + μ cos θ) / (cos θ - μ sin θ) = v² / (r·g).",
+            "Divide numerator and denominator by cos θ: (tan θ + μ) / (1 - μ tan θ) = v² / (r·g).",
+            "Therefore: v_max = √[ r · g · (μ + tan θ) / (1 - μ · tan θ) ]."
+          ],
+          "keyTakeaway": "In exams, always draw the resolved force vectors N cos θ, N sin θ, f cos θ, and f sin θ clearly on the inclined surface."
+        }
+      ],
+      "examTips": [
+        {
+          "title": "Free Body Diagram (FBD) Best Practice",
+          "description": "Always isolate the body, choose convenient orthogonal coordinate axes (often parallel and perpendicular to the incline), and resolve all off-axis forces before writing equations.",
+          "isCommonPitfall": false
+        },
+        {
+          "title": "Action-Reaction Misconception",
+          "description": "Action and reaction never cancel each other because they act on two different bodies!",
+          "isCommonPitfall": true
+        },
+        {
+          "title": "Static Friction is Variable",
+          "description": "fs is NOT always equal to μs·N; it is equal to whatever applied force is trying to cause motion, until it reaches μs·N.",
+          "isCommonPitfall": true
+        }
+      ]
+    },
+    "c11_chem_ch2": {
+      "chapterId": "chapterId",
+      "overview": "Chemical Bonding explains how atoms combine to form stable molecules. Covers Lewis structures, resonance, VSEPR geometries, hybridisation schemes, and molecular orbital theory (MOT).",
+      "keyConcepts": [
+        {
+          "title": "VSEPR Theory & Molecular Shapes",
+          "explanation": "Valence Shell Electron Pair Repulsion theory states that electron pairs around a central atom repel each other and adopt an orientation that minimizes electrostatic repulsion. Order of repulsions: Lone Pair-Lone Pair (lp-lp) > Lone Pair-Bond Pair (lp-bp) > Bond Pair-Bond Pair (bp-bp).",
+          "keyPoints": [
+            "NH₃ has 3 bond pairs and 1 lone pair: Geometry is tetrahedral, but shape is Trigonal Pyramidal (bond angle 107°)",
+            "H₂O has 2 bond pairs and 2 lone pairs: Shape is Bent/V-shaped (bond angle 104.5°)",
+            "PCl₅ has 5 bond pairs (sp³d): Trigonal bipyramidal with axial bonds longer than equatorial bonds due to repulsion"
+          ],
+          "keyFormula": "Steric Number = (Number of bonded atoms) + (Number of lone pairs)",
+          "examImportance": "Very High - Direct molecular shape questions"
+        },
+        {
+          "title": "Molecular Orbital Theory (MOT) & Bond Order",
+          "explanation": "Atomic orbitals combine linearly (LCAO) to form bonding (σ, π) and antibonding (σ*, π*) molecular orbitals. Bond Order = 1/2 · (Nb - Na), where Nb is number of electrons in bonding MOs and Na is in antibonding MOs.",
+          "keyPoints": [
+            "Bond order > 0 implies stable molecule; higher bond order indicates higher bond dissociation energy and shorter bond length",
+            "O₂ is paramagnetic because it has two unpaired electrons in π*2px and π*2py orbitals (fails Lewis theory, proved by MOT)"
+          ],
+          "keyFormula": "Bond Order = (Nb - Na) / 2",
+          "examImportance": "Crucial - O2, N2, CO bond order and magnetic behavior"
+        }
+      ],
+      "mindMapSummary": [
+        "Octet Rule & Limitations (expanded octet in PCl₅, SF₆; odd-electron NO; incomplete octet BF₃)",
+        "VSEPR: lp-lp > lp-bp > bp-bp => alters regular bond angles",
+        "Hybridisation: sp (180°), sp² (120°), sp³ (109.5°), sp³d (90° & 120°), sp³d² (90°)",
+        "MOT: LCAO; Bond Order = (Nb - Na)/2; Paramagnetic (unpaired e⁻) vs Diamagnetic (paired e⁻)"
+      ],
+      "formulas": [
+        {
+          "id": "f_c11_c1",
+          "subjectId": "c11_chemistry",
+          "chapterId": "c11_chem_ch2",
+          "chapterTitle": "Chemical Bonding",
+          "name": "Bond Order",
+          "formulaText": "BO = (Nb - Na) / 2",
+          "whereTerms": "Nb = electrons in bonding MOs, Na = electrons in antibonding MOs",
+          "applicationNote": "Determine bond stability and multiplicity"
+        },
+        {
+          "id": "f_c11_c2",
+          "subjectId": "c11_chemistry",
+          "chapterId": "c11_chem_ch2",
+          "chapterTitle": "Chemical Bonding",
+          "name": "Dipole Moment",
+          "formulaText": "μ = q · d",
+          "whereTerms": "q = magnitude of charge (esu/Coulombs), d = separation distance (cm/m)",
+          "applicationNote": "Measure molecular polarity; 1 Debye = 3.335 × 10⁻³⁰ C·m"
+        }
+      ],
+      "derivationsAndDiagrams": [],
+      "examTips": [
+        {
+          "title": "Why are axial bonds in PCl₅ longer?",
+          "description": "Axial P-Cl bonds experience three 90° repulsions from equatorial bond pairs, while equatorial bonds experience only two 90° repulsions. Hence axial bonds are longer and weaker.",
+          "isCommonPitfall": false
+        },
+        {
+          "title": "Electronic Configuration for O₂ vs N₂ in MOT",
+          "description": "For molecules with ≤ 14 electrons (Li₂ to N₂): π2px = π2py comes BEFORE σ2pz. For > 14 electrons (O₂, F₂): σ2pz comes BEFORE π2px = π2py.",
+          "isCommonPitfall": false
+        }
+      ]
+    },
+    "c12_phy_ch1": {
+      "chapterId": "chapterId",
+      "overview": "Electric Charges and Fields is the foundational chapter of electrodynamics for Class 12 CBSE Board and entrance exams (JEE/NEET). It covers Coulomb's law, electric dipole interactions, and Gauss's law applications.",
+      "keyConcepts": [
+        {
+          "title": "Coulomb's Law & Vector Form",
+          "explanation": "The electrostatic force between two stationary point charges q₁ and q₂ separated by distance r in vacuum is: F = 1/(4πε₀) · (q₁ q₂ / r²), where 1/(4πε₀) = 8.99 × 10⁹ N·m²/C². In vector form: F₁₂ = -F₂₁.",
+          "keyPoints": [
+            "ε₀ is permittivity of free space = 8.854 × 10⁻¹² C²/(N·m²)",
+            "In a medium of dielectric constant K, electrostatic force reduces by factor K: F_med = F_vac / K",
+            "Obeys Newton's third law and acts along the line joining the centers of the two charges (central force)"
+          ],
+          "keyFormula": "F = (1 / 4πε₀) · (q₁·q₂ / r²),  F_med = F / K",
+          "examImportance": "Essential - Involves 1-mark theory & 2-mark vector calculations"
+        },
+        {
+          "title": "Electric Dipole & Dipole Fields",
+          "explanation": "An electric dipole consists of two equal and opposite point charges ±q separated by a distance 2a. Dipole moment p = q · (2a), directed from negative to positive charge.",
+          "keyPoints": [
+            "Electric field on Axial line (r >> a): E_axial = (1 / 4πε₀) · (2p / r³), in the direction of p",
+            "Electric field on Equatorial line (r >> a): E_eq = (1 / 4πε₀) · (p / r³), in opposite direction of p",
+            "Ratio E_axial / E_eq = 2 : 1 for a short dipole",
+            "Torque on dipole in uniform electric field: τ = p × E = p·E·sin θ. Potential energy U = -p · E = -p·E·cos θ"
+          ],
+          "keyFormula": "E_axial = 2kp / r³,  E_eq = kp / r³,  τ = p × E,  U = -p · E",
+          "examImportance": "Very High - Direct 3 or 5-mark derivation in board exams"
+        },
+        {
+          "title": "Gauss's Law & Key Derivations",
+          "explanation": "The total electric flux Φ through any closed surface is equal to 1/ε₀ times the net charge enclosed by the surface: Φ = ∮ E · dA = q_enclosed / ε₀.",
+          "keyPoints": [
+            "Infinitely long straight thin charged wire: E = λ / (2πε₀ r), where λ = linear charge density",
+            "Uniformly charged infinite plane sheet: E = σ / (2ε₀), independent of distance r!",
+            "Uniformly charged thin spherical shell (radius R): Outside (r > R) E = Q / (4πε₀ r²); Inside (r < R) E = 0"
+          ],
+          "keyFormula": "∮ E · dA = q_in / ε₀; Wire: E = λ/(2πε₀r); Sheet: E = σ/(2ε₀)",
+          "examImportance": "Crucial - Guaranteed 5-mark question in Class 12 Boards"
+        }
+      ],
+      "mindMapSummary": [
+        "Charge properties: Quantization (Q = ne), Conservation, Additivity",
+        "Coulomb's Law: F = k·|q₁q₂|/r²; Vector form verifies Newton's 3rd Law",
+        "Electric Field: E = F/q₀; Radial from +ve, convergent to -ve",
+        "Dipole: p = q(2a) (-q to +q); Axial field is TWICE equatorial field",
+        "Gauss's Theorem: ∮ E·dA = q_in/ε₀; Field inside charged conducting shell is strictly ZERO"
+      ],
+      "formulas": [
+        {
+          "id": "f_c12_p1",
+          "subjectId": "c12_physics",
+          "chapterId": "c12_phy_ch1",
+          "chapterTitle": "Electric Charges & Fields",
+          "name": "Coulomb's Law",
+          "formulaText": "F = (1 / 4πε₀) · (|q₁ · q₂| / r²)",
+          "whereTerms": "ε₀ = 8.854 × 10⁻¹² C²/(N·m²), r = separation (m)",
+          "applicationNote": "Force between two static point charges"
+        },
+        {
+          "id": "f_c12_p2",
+          "subjectId": "c12_physics",
+          "chapterId": "c12_phy_ch1",
+          "chapterTitle": "Electric Charges & Fields",
+          "name": "Electric Dipole Moment",
+          "formulaText": "p = q · 2a",
+          "whereTerms": "q = charge magnitude, 2a = vector distance from -q to +q",
+          "applicationNote": "Dipole strength in electrostatic fields"
+        },
+        {
+          "id": "f_c12_p3",
+          "subjectId": "c12_physics",
+          "chapterId": "c12_phy_ch1",
+          "chapterTitle": "Electric Charges & Fields",
+          "name": "Electric Field (Infinite Line Charge)",
+          "formulaText": "E = λ / (2πε₀ · r)",
+          "whereTerms": "λ = linear charge density (C/m), r = perpendicular distance",
+          "applicationNote": "Electric field due to long straight charged wire"
+        },
+        {
+          "id": "f_c12_p4",
+          "subjectId": "c12_physics",
+          "chapterId": "c12_phy_ch1",
+          "chapterTitle": "Electric Charges & Fields",
+          "name": "Electric Field (Infinite Plane Sheet)",
+          "formulaText": "E = σ / (2ε₀)",
+          "whereTerms": "σ = surface charge density (C/m²)",
+          "applicationNote": "Note: Independent of distance r from the sheet"
+        }
+      ],
+      "derivationsAndDiagrams": [
+        {
+          "title": "Derivation of Electric Field on Axial Line of an Electric Dipole",
+          "steps": [
+            "Consider an electric dipole consisting of -q at point A and +q at point B separated by 2a. Let O be the center.",
+            "Let P be a point on the axial line at distance r from center O.",
+            "Distance of P from +q is (r - a), and distance of P from -q is (r + a).",
+            "Electric field due to +q: E₊ = [1/(4πε₀)] · [q / (r - a)²] along BP.",
+            "Electric field due to -q: E₋ = [1/(4πε₀)] · [q / (r + a)²] along PA.",
+            "Net electric field E = E₊ - E₋ = [q / (4πε₀)] · [1/(r - a)² - 1/(r + a)²].",
+            "Combining fractions: 1/(r - a)² - 1/(r + a)² = [(r + a)² - (r - a)²] / (r² - a²)² = 4ar / (r² - a²)².",
+            "Thus, E = [1/(4πε₀)] · [2·(q·2a)·r / (r² - a²)²]. Since p = q·2a, E = [1/(4πε₀)] · [2pr / (r² - a²)²].",
+            "For a short dipole where r >> a, neglect a² in comparison to r²: E_axial = [1/(4πε₀)] · [2p / r³]."
+          ],
+          "keyTakeaway": "Always draw the coordinate line showing A(-a), O(0), B(+a), and P(r) with vector arrows E₊ and E₋ clearly marked."
+        }
+      ],
+      "examTips": [
+        {
+          "title": "Electric Field Lines Never Cross",
+          "description": "If two field lines crossed, there would be two tangents at that point, implying two distinct directions of electric field at a single point, which is physically impossible.",
+          "isCommonPitfall": false
+        },
+        {
+          "title": "Field of Infinite Sheet is Constant",
+          "description": "Remember that E = σ / (2ε₀) does NOT depend on distance r. If distance is doubled, the electric field remains unchanged! This is a favorite CBSE MCQ trap.",
+          "isCommonPitfall": true
+        },
+        {
+          "title": "Sign of Flux",
+          "description": "Flux is positive when field lines leave the closed surface (outward normal) and negative when field lines enter the surface.",
+          "isCommonPitfall": false
+        }
+      ]
+    },
+    "c12_chem_ch1": {
+      "chapterId": "chapterId",
+      "overview": "Solutions deals with liquid mixtures, vapor pressure thermodynamics, and colligative properties which depend solely on the number of solute particles rather than their identity.",
+      "keyConcepts": [
+        {
+          "title": "Raoult's Law & Liquid Solutions",
+          "explanation": "For a solution of volatile liquids, the partial vapor pressure of each component is directly proportional to its mole fraction: p₁ = p₁°·x₁. Solutions that obey Raoult's law over the entire concentration range are Ideal solutions (ΔH_mix = 0, ΔV_mix = 0, e.g., Benzene + Toluene).",
+          "keyPoints": [
+            "Positive deviation (A-B interactions weaker than A-A and B-B): p_total > p_ideal, ΔH_mix > 0 (Endothermic), forms minimum boiling azeotrope (e.g., Ethanol + Water)",
+            "Negative deviation (A-B interactions stronger, e.g., due to H-bonding): p_total < p_ideal, ΔH_mix < 0 (Exothermic), forms maximum boiling azeotrope (e.g., Chloroform + Acetone, Nitric Acid + Water)"
+          ],
+          "keyFormula": "p₁ = p₁° · x₁,  p_total = p₁ + p₂",
+          "examImportance": "Very High - Involves conceptual reasoning and graphical plots"
+        },
+        {
+          "title": "Colligative Properties & Van't Hoff Factor (i)",
+          "explanation": "Colligative properties depend strictly on the number of solute particles relative to total solvent particles: Relative lowering of vapor pressure, Elevation in boiling point (ΔTb = i·Kb·m), Depression in freezing point (ΔTf = i·Kf·m), and Osmotic pressure (π = i·C·R·T).",
+          "keyPoints": [
+            "Van't Hoff factor i = (Observed colligative property) / (Calculated colligative property)",
+            "For dissociation: i = 1 + (n - 1)·α, where n is number of ions and α is degree of dissociation (for NaCl, n=2; for K₂SO₄, n=3)",
+            "For association: i = 1 + (1/n - 1)·α (e.g., Acetic acid in benzene dimerizes, n=2, so i < 1)"
+          ],
+          "keyFormula": "ΔTb = i·Kb·m,  ΔTf = i·Kf·m,  π = i·CRT,  i = 1 + (n - 1)α",
+          "examImportance": "Essential - Guaranteed 3 or 5-mark numerical problem"
+        }
+      ],
+      "mindMapSummary": [
+        "Concentration Units: Molarity (temp-dependent), Molality & Mole Fraction (temp-independent)",
+        "Henry's Law: p = KH · x (KH increases with temp => gas solubility in liquid decreases)",
+        "Raoult's Law: Ideal vs Non-ideal (+ve and -ve deviations, azeotropic mixtures)",
+        "Colligative Properties: Δp/p₁° = i·x₂,  ΔTb = i·Kb·m,  ΔTf = i·Kf·m,  π = i·CRT",
+        "Abnormal Molar Mass: M_observed = M_calculated / i"
+      ],
+      "formulas": [
+        {
+          "id": "f_c12_s1",
+          "subjectId": "c12_chemistry",
+          "chapterId": "c12_chem_ch1",
+          "chapterTitle": "Solutions",
+          "name": "Elevation in Boiling Point",
+          "formulaText": "ΔTb = i · Kb · m = i · Kb · (w₂ × 1000) / (M₂ × w₁)",
+          "whereTerms": "Kb = molal boiling point elevation constant, m = molality",
+          "applicationNote": "Used to determine molecular mass of non-volatile solutes"
+        },
+        {
+          "id": "f_c12_s2",
+          "subjectId": "c12_chemistry",
+          "chapterId": "c12_chem_ch1",
+          "chapterTitle": "Solutions",
+          "name": "Depression in Freezing Point",
+          "formulaText": "ΔTf = i · Kf · m = i · Kf · (w₂ × 1000) / (M₂ × w₁)",
+          "whereTerms": "Kf = molal freezing point depression (cryoscopic) constant",
+          "applicationNote": "Applied in anti-freeze solutions (ethylene glycol in car radiators)"
+        },
+        {
+          "id": "f_c12_s3",
+          "subjectId": "c12_chemistry",
+          "chapterId": "c12_chem_ch1",
+          "chapterTitle": "Solutions",
+          "name": "Osmotic Pressure",
+          "formulaText": "π = i · C · R · T = i · (n₂ / V) · R · T",
+          "whereTerms": "C = molarity (mol/L), R = 0.0821 L·atm/(mol·K), T = temperature in K",
+          "applicationNote": "Preferred colligative property for proteins & polymers because measurable at room temp"
+        },
+        {
+          "id": "f_c12_s4",
+          "subjectId": "c12_chemistry",
+          "chapterId": "c12_chem_ch1",
+          "chapterTitle": "Solutions",
+          "name": "Van't Hoff Factor for Dissociation",
+          "formulaText": "α = (i - 1) / (n - 1)",
+          "whereTerms": "α = degree of dissociation, n = number of ions produced per formula unit",
+          "applicationNote": "Calculates electrolyte ionization percentage"
+        }
+      ],
+      "derivationsAndDiagrams": [],
+      "examTips": [
+        {
+          "title": "Why is Osmotic Pressure Best for Polymers?",
+          "description": "Biomolecules like proteins are unstable at higher temperatures (they denature) and have very small solubility, resulting in negligible ΔTb and ΔTf, but measurable osmotic pressure at room temperature with molarity.",
+          "isCommonPitfall": false
+        },
+        {
+          "title": "Always Check for Dissociation/Association",
+          "description": "Never forget the Van't Hoff factor i! For salts like CaCl₂, n = 3. Missing i = 3 leads to zero marks on numericals.",
+          "isCommonPitfall": true
+        }
+      ]
+    },
+    "c12_math_ch3": {
+      "chapterId": "chapterId",
+      "overview": "Integrals is the heavyweight chapter of Class 12 CBSE Mathematics, carrying immense weightage in Board papers and engineering entrance exams. Covers indefinite integral techniques, by-parts, partial fractions, and definite integral properties.",
+      "keyConcepts": [
+        {
+          "title": "Integration By Parts & ILATE Rule",
+          "explanation": "∫ u·v dx = u·∫ v dx - ∫ [ (du/dx) · ∫ v dx ] dx. Choose the first function u using the priority acronym ILATE: Inverse trigonometric, Logarithmic, Algebraic, Trigonometric, Exponential.",
+          "keyPoints": [
+            "Special standard form: ∫ e^x [ f(x) + f'(x) ] dx = e^x · f(x) + C",
+            "When integrating single functions like ln x or sin⁻¹ x, take the second function v = 1"
+          ],
+          "keyFormula": "∫ u·v dx = u ∫ v dx - ∫ (u' ∫ v dx) dx;  ∫ e^x [f(x) + f'(x)] dx = e^x f(x) + C",
+          "examImportance": "Essential - Common in 3-mark questions"
+        },
+        {
+          "title": "King's Property of Definite Integrals",
+          "explanation": "Property P4: ∫ₐᵇ f(x) dx = ∫ₐᵇ f(a + b - x) dx. For limits from 0 to a: ∫₀ᵃ f(x) dx = ∫₀ᵃ f(a - x) dx.",
+          "keyPoints": [
+            "Frequently solves tricky integrals like ∫₀^(π/2) [√sin x / (√sin x + √cos x)] dx = π/4",
+            "Even and Odd functions: ∫₋ₐᵃ f(x) dx = 2 ∫₀ᵃ f(x) dx if f(-x) = f(x) (even), and 0 if f(-x) = -f(x) (odd)"
+          ],
+          "keyFormula": "∫₀ᵃ f(x) dx = ∫₀ᵃ f(a - x) dx,  ∫₋ₐᵃ f(x) dx = 0 (if odd)",
+          "examImportance": "Crucial - Guaranteed 5-mark board problem"
+        }
+      ],
+      "mindMapSummary": [
+        "Indefinite: Method of Substitution -> By Parts (ILATE) -> Partial Fractions",
+        "Special Integral Forms: ∫ 1/(x² + a²) dx = 1/a tan⁻¹(x/a); ∫ 1/√(a² - x²) dx = sin⁻¹(x/a)",
+        "Definite: Fundamental Theorem of Calculus; P4 King's property; Symmetry properties for even/odd"
+      ],
+      "formulas": [
+        {
+          "id": "f_c12_m1",
+          "subjectId": "c12_math",
+          "chapterId": "c12_math_ch3",
+          "chapterTitle": "Integrals",
+          "name": "Standard Exponential Form",
+          "formulaText": "∫ e^x [ f(x) + f'(x) ] dx = e^x · f(x) + C",
+          "whereTerms": "f(x) = any differentiable function",
+          "applicationNote": "Instant recognition shortcut for CBSE and JEE"
+        },
+        {
+          "id": "f_c12_m2",
+          "subjectId": "c12_math",
+          "chapterId": "c12_math_ch3",
+          "chapterTitle": "Integrals",
+          "name": "King's Definite Integral Property",
+          "formulaText": "∫₀ᵃ f(x) dx = ∫₀ᵃ f(a - x) dx",
+          "whereTerms": "a = upper limit",
+          "applicationNote": "Add equation (1) and (2) to cancel denominator"
+        }
+      ],
+      "derivationsAndDiagrams": [],
+      "examTips": [
+        {
+          "title": "Don't Forget + C in Indefinite Integrals",
+          "description": "CBSE board marking schemes strictly deduct 1/2 mark if the arbitrary constant of integration + C is missing from your final indefinite integral answer.",
+          "isCommonPitfall": true
+        },
+        {
+          "title": "Using the King's Property",
+          "description": "Label original integral as I = ∫₀ᵃ f(x) dx ... (1). Apply King's property to get I = ∫₀ᵃ f(a-x) dx ... (2). Then add (1) and (2) to get 2I. Most terms will simplify to 1!",
+          "isCommonPitfall": false
+        }
+      ]
+    }
+  },
+  "fallback_notes": {
+    "class_10": {
+      "chapterId": "chapterId",
+      "overview": "Comprehensive high-yield notes curated specifically for Class 10 Board exam syllabus. Covers fundamental definitions, board marking criteria, and model explanations.",
+      "keyConcepts": [
+        {
+          "title": "Core Theory & Principles",
+          "explanation": "Detailed breakdown of the core curriculum concepts, standard NCERT definitions, and key experimental observations.",
+          "keyPoints": [
+            "Key NCERT definition points",
+            "Step-by-step reasoning",
+            "Direct board exam applications"
+          ],
+          "examImportance": "High",
+          "keyFormula": null
+        },
+        {
+          "title": "Important Laws & Principles",
+          "explanation": "Key physical laws, theorems, or grammatical conventions tested in annual examinations.",
+          "keyPoints": [
+            "Statement of the law",
+            "Mathematical formulation",
+            "Significance in practical applications"
+          ],
+          "examImportance": "Very High",
+          "keyFormula": null
+        }
+      ],
+      "mindMapSummary": [
+        "Foundational Concepts -> Analytical reasoning -> Board-style formulations -> Practical applications"
+      ],
+      "formulas": [
+        {
+          "id": "f_std_$chapterId",
+          "subjectId": "c10_subject",
+          "chapterId": "chapterId",
+          "chapterTitle": "Chapter Study",
+          "name": "Key Formulation",
+          "formulaText": "Result = Factor(x)",
+          "whereTerms": "x = primary variable",
+          "applicationNote": "Exam reference"
+        }
+      ],
+      "derivationsAndDiagrams": [],
+      "examTips": [
+        {
+          "title": "Keyword Highlighting",
+          "description": "Always underline key terms and definitions in your board examination sheet.",
+          "isCommonPitfall": false
+        },
+        {
+          "title": "Diagram Conventions",
+          "description": "Always draw pencil diagrams with neat right-side labels.",
+          "isCommonPitfall": false
+        }
+      ]
+    },
+    "class_11": {
+      "chapterId": "chapterId",
+      "overview": "Detailed senior secondary curriculum notes for Class 11. Designed for conceptual clarity, NCERT mastery, and board syllabus alignment.",
+      "keyConcepts": [
+        {
+          "title": "Foundational Principles",
+          "explanation": "Theoretical framework and key definitions as mandated by modern high school syllabus.",
+          "keyPoints": [
+            "Precise NCERT terminology",
+            "Core derivations and step explanations",
+            "High-frequency exam questions"
+          ],
+          "examImportance": "High",
+          "keyFormula": null
+        }
+      ],
+      "mindMapSummary": [
+        "Core theory -> Mathematical formulation -> Real-world examples -> Exam shortcuts"
+      ],
+      "formulas": [],
+      "derivationsAndDiagrams": [],
+      "examTips": [
+        {
+          "title": "Consistent Unit System",
+          "description": "Always express numerical quantities in standard SI units before solving.",
+          "isCommonPitfall": false
+        }
+      ]
+    },
+    "class_12": {
+      "chapterId": "chapterId",
+      "overview": "Complete study notes compiled from NCERT textbooks and recent CBSE Class 12 board examination marking schemes.",
+      "keyConcepts": [
+        {
+          "title": "Core Theory & Applications",
+          "explanation": "In-depth conceptual breakdown, standard derivations, and structured definitions as required by examiners.",
+          "keyPoints": [
+            "Precise NCERT terminology",
+            "Structured logical derivation",
+            "High-frequency exam applications"
+          ],
+          "examImportance": "High",
+          "keyFormula": null
+        }
+      ],
+      "mindMapSummary": [
+        "Concept Definition -> Mathematical/Reaction Formulations -> Board Traps -> Summary"
+      ],
+      "formulas": [],
+      "derivationsAndDiagrams": [],
+      "examTips": [
+        {
+          "title": "Step Marking",
+          "description": "Board examiners award step marks. Even if final calculation is unfinished, write the formula and substitutions clearly.",
+          "isCommonPitfall": false
+        }
+      ]
+    }
+  },
+  "quizzes": {
+    "c10_sci_ch4": [
+      {
+        "id": "c10_q_el_1",
+        "chapterId": "c10_sci_ch4",
+        "questionText": "A piece of wire of resistance R is cut into 5 equal parts. These parts are then connected in parallel. If the equivalent resistance of this combination is R', then the ratio R / R' is:",
+        "options": [
+          "1/25",
+          "1/5",
+          "5",
+          "25"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Each piece has resistance r = R / 5. In parallel, 1/R' = 1/r + 1/r + 1/r + 1/r + 1/r = 5/r = 5 / (R/5) = 25 / R. Therefore, R / R' = 25.",
+        "hint": "Remember that resistance is proportional to length, and parallel resistance uses reciprocal addition.",
+        "difficulty": "medium",
+        "questionType": "numerical"
+      },
+      {
+        "id": "c10_q_el_2",
+        "chapterId": "c10_sci_ch4",
+        "questionText": "Which of the following terms does NOT represent electrical power in a circuit?",
+        "options": [
+          "I²R",
+          "IR²",
+          "VI",
+          "V² / R"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Electrical power is given by P = V·I. Using Ohm's Law (V = IR), P = (IR)·I = I²R, and using I = V/R, P = V(V/R) = V²/R. IR² is physically incorrect and does not represent power.",
+        "hint": "Combine P = VI with Ohm's law V = IR.",
+        "difficulty": "easy",
+        "questionType": "conceptual"
+      },
+      {
+        "id": "c10_q_el_3",
+        "chapterId": "c10_sci_ch4",
+        "questionText": "An electric bulb is rated 220 V and 100 W. When it is operated on 110 V, the power consumed will be:",
+        "options": [
+          "100 W",
+          "75 W",
+          "50 W",
+          "25 W"
+        ],
+        "correctOptionIndex": 3,
+        "explanation": "Resistance of the bulb filament is constant: R = V² / P = (220)² / 100 = 484 Ω. When operated at V' = 110 V: P' = (V')² / R = (110)² / 484 = 12100 / 484 = 25 W.",
+        "hint": "The filament's resistance R remains constant regardless of the operating voltage.",
+        "difficulty": "medium",
+        "questionType": "numerical"
+      },
+      {
+        "id": "c10_q_el_4",
+        "chapterId": "c10_sci_ch4",
+        "questionText": "Assertion (A): An alloy like nichrome is commonly used in electrical heating appliances.\nReason (R): Alloys have high resistivity and do not oxidize (burn) readily at high temperatures.",
+        "options": [
+          "Both A and R are true and R is the correct explanation of A",
+          "Both A and R are true but R is NOT the correct explanation of A",
+          "A is true but R is false",
+          "A is false but R is true"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Nichrome is preferred for heating elements because of its high resistivity and high melting point, and because it does not burn or oxidize easily even at red-hot temperatures.",
+        "hint": "Recall why pure metals like copper are not used as heating elements.",
+        "difficulty": "easy",
+        "questionType": "assertion_reason"
+      },
+      {
+        "id": "c10_q_el_5",
+        "chapterId": "c10_sci_ch4",
+        "questionText": "How much work is done in moving a charge of 2 C across two points having a potential difference 12 V?",
+        "options": [
+          "6 J",
+          "10 J",
+          "24 J",
+          "48 J"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "By definition of potential difference, V = W / Q  =>  W = V × Q = 12 V × 2 C = 24 Joules.",
+        "hint": "Work done = Potential Difference × Charge.",
+        "difficulty": "easy",
+        "questionType": "numerical"
+      },
+      {
+        "id": "c10_q_el_6",
+        "chapterId": "c10_sci_ch4",
+        "questionText": "A cylindrical conductor of length 'l' and uniform cross-section 'A' has resistance R. Another conductor of length 2l and resistance R of the same material has cross-section area:",
+        "options": [
+          "A / 2",
+          "A",
+          "2A",
+          "4A"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "R = ρ·l / A. For the second wire, R' = ρ·(2l) / A'. Since R' = R, ρ·(2l)/A' = ρ·l/A  =>  2 / A' = 1 / A  =>  A' = 2A.",
+        "hint": "Equate both resistances since they are given to be equal and of the same material.",
+        "difficulty": "medium",
+        "questionType": "conceptual"
+      }
+    ],
+    "c10_math_ch1": [
+      {
+        "id": "c10_qm_1",
+        "chapterId": "c10_math_ch1",
+        "questionText": "The value of k for which the quadratic equation 2x² + kx + 3 = 0 has two equal roots is:",
+        "options": [
+          "±2",
+          "±2√6",
+          "±√6",
+          "±6"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "For equal roots, D = b² - 4ac = 0. Here a = 2, b = k, c = 3. So k² - 4(2)(3) = 0 => k² - 24 = 0 => k² = 24 => k = ±√24 = ±2√6.",
+        "hint": "Set the discriminant b² - 4ac equal to zero.",
+        "difficulty": "medium",
+        "questionType": "numerical"
+      },
+      {
+        "id": "c10_qm_2",
+        "chapterId": "c10_math_ch1",
+        "questionText": "If one root of the quadratic equation 2x² + kx - 6 = 0 is 2, then the value of k is:",
+        "options": [
+          "1",
+          "-1",
+          "2",
+          "-2"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Since x = 2 is a root, it must satisfy the equation: 2(2)² + k(2) - 6 = 0 => 8 + 2k - 6 = 0 => 2 + 2k = 0 => 2k = -2 => k = -1.",
+        "hint": "Substitute x = 2 into the equation and solve for k.",
+        "difficulty": "easy",
+        "questionType": "numerical"
+      }
+    ],
+    "c11_phy_ch2": [
+      {
+        "id": "c11_qp_1",
+        "chapterId": "c11_phy_ch2",
+        "questionText": "A bullet of mass 0.04 kg moving with a speed of 90 m/s enters a heavy wooden block and is stopped after a distance of 60 cm. The average resistive force exerted by the block on the bullet is:",
+        "options": [
+          "270 N",
+          "300 N",
+          "180 N",
+          "240 N"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Initial velocity u = 90 m/s, final velocity v = 0, distance s = 0.6 m. Using v² = u² + 2as: 0 = 90² + 2a(0.6)  =>  1.2a = -8100  =>  a = -6750 m/s². Resistive force F = m|a| = 0.04 kg × 6750 m/s² = 270 N.",
+        "hint": "Use the third equation of motion v² = u² + 2as, then F = ma.",
+        "difficulty": "medium",
+        "questionType": "numerical"
+      },
+      {
+        "id": "c11_qp_2",
+        "chapterId": "c11_phy_ch2",
+        "questionText": "Why does a cricket player lower his hands while catching a ball?",
+        "options": [
+          "To increase the impact force",
+          "To increase the time of contact, thereby reducing the rate of change of momentum and impact force",
+          "To decrease the momentum of the ball to zero faster",
+          "To improve aerodynamic lift"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "From Newton's second law, Force = Δp / Δt. By pulling his hands back, the cricketer increases the time Δt over which the momentum is reduced to zero. A larger time interval reduces the rate of change of momentum, exerting a much smaller force on the hands.",
+        "hint": "Think about the Impulse formula: Impulse = F × Δt.",
+        "difficulty": "easy",
+        "questionType": "conceptual"
+      },
+      {
+        "id": "c11_qp_3",
+        "chapterId": "c11_phy_ch2",
+        "questionText": "The angle of inclination of an inclined plane is θ. If the coefficient of static friction is μs, the body placed on the plane will just begin to slide down when:",
+        "options": [
+          "θ = sin⁻¹(μs)",
+          "θ = cos⁻¹(μs)",
+          "θ = tan⁻¹(μs)",
+          "θ = cot⁻¹(μs)"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "At the verge of sliding down, the component of gravity down the plane equals the limiting friction: mg sin θ = fs(max) = μs·N = μs·mg cos θ. Dividing gives sin θ / cos θ = μs  =>  tan θ = μs, so θ = tan⁻¹(μs). This angle is called the angle of repose.",
+        "hint": "Balance the parallel component mg sin θ with limiting friction μs·mg cos θ.",
+        "difficulty": "easy",
+        "questionType": "conceptual"
+      }
+    ],
+    "c12_phy_ch1": [
+      {
+        "id": "c12_qp_1",
+        "chapterId": "c12_phy_ch1",
+        "questionText": "An electric dipole of dipole moment p is placed in a uniform electric field E at an angle θ with the field. The torque experienced by the dipole and its potential energy are respectively:",
+        "options": [
+          "τ = p·E·sin θ,  U = -p·E·cos θ",
+          "τ = p·E·cos θ,  U = p·E·sin θ",
+          "τ = 0,  U = -p·E",
+          "τ = p·E,  U = 0"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Torque on a dipole in a uniform electric field is given by vector cross product τ = p × E, so magnitude is τ = p·E·sin θ. Potential energy is defined as work done: U = -p · E = -p·E·cos θ. When θ = 0°, it is in stable equilibrium (U = -pE, τ = 0).",
+        "hint": "Recall cross product for torque and dot product with negative sign for potential energy.",
+        "difficulty": "easy",
+        "questionType": "conceptual"
+      },
+      {
+        "id": "c12_qp_2",
+        "chapterId": "c12_phy_ch1",
+        "questionText": "A spherical Gaussian surface encloses a point charge q at its center. If the radius of the spherical surface is doubled, how does the electric flux through the surface change?",
+        "options": [
+          "Becomes four times",
+          "Becomes doubled",
+          "Remains unchanged",
+          "Becomes halved"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "By Gauss's Law, electric flux Φ = q_enclosed / ε₀. It depends solely on the net charge enclosed inside the surface and is completely independent of the shape, size, or radius of the Gaussian surface.",
+        "hint": "Look at the variables present in Gauss's law formula Φ = q_in / ε₀.",
+        "difficulty": "easy",
+        "questionType": "conceptual"
+      },
+      {
+        "id": "c12_qp_3",
+        "chapterId": "c12_phy_ch1",
+        "questionText": "Two point charges +3 μC and +8 μC repel each other with a force of 40 N. If a charge of -5 μC is added to each of them, then the force between them will become:",
+        "options": [
+          "-10 N (attractive)",
+          "+10 N (repulsive)",
+          "+20 N (repulsive)",
+          "-20 N (attractive)"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Initial charges: q₁ = 3 μC, q₂ = 8 μC. Force F = k·(3)(8) / r² = 24k / r² = 40 N  =>  k / r² = 40 / 24 = 5 / 3. New charges: q₁' = 3 - 5 = -2 μC, and q₂' = 8 - 5 = +3 μC. New force F' = k·(-2)(3) / r² = -6k / r² = -6 × (5/3) = -10 N. Negative sign indicates an attractive force.",
+        "hint": "Calculate the new charges after adding -5 μC to each, then find the ratio of product of charges.",
+        "difficulty": "medium",
+        "questionType": "numerical"
+      },
+      {
+        "id": "c12_qp_4",
+        "chapterId": "c12_phy_ch1",
+        "questionText": "Assertion (A): The electric field inside a charged hollow conducting sphere is zero.\nReason (R): Electrostatic shielding occurs because all net charge on a conductor resides entirely on its outer surface.",
+        "options": [
+          "Both A and R are true and R is the correct explanation of A",
+          "Both A and R are true but R is NOT the correct explanation of A",
+          "A is true but R is false",
+          "A is false but R is true"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "In static equilibrium, excess charge on a conductor resides completely on the outer surface. Hence, any Gaussian surface drawn inside encloses zero charge: ∮ E·dA = 0 / ε₀ = 0, proving E = 0 inside. This principle is utilized in electrostatic shielding (Faraday cages).",
+        "hint": "Think about where charges reside on a conductor in electrostatics.",
+        "difficulty": "easy",
+        "questionType": "assertion_reason"
+      }
+    ],
+    "c12_chem_ch1": [
+      {
+        "id": "c12_qc_1",
+        "chapterId": "c12_chem_ch1",
+        "questionText": "Which of the following pairs of solutions is expected to exhibit negative deviation from Raoult's law?",
+        "options": [
+          "Ethanol + Acetone",
+          "Benzene + Toluene",
+          "Chloroform + Acetone",
+          "Carbon tetrachloride + Chloroform"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "When chloroform (CHCl₃) is mixed with acetone (CH₃COCH₃), intermolecular hydrogen bonding forms between the H atom of chloroform and the carbonyl oxygen of acetone. These A-B attractive interactions are stronger than A-A and B-B interactions, reducing escaping tendency and leading to negative deviation from Raoult's law.",
+        "hint": "Look for a pair that forms new strong hydrogen bonds when mixed.",
+        "difficulty": "medium",
+        "questionType": "conceptual"
+      },
+      {
+        "id": "c12_qc_2",
+        "chapterId": "c12_chem_ch1",
+        "questionText": "The Van't Hoff factor (i) for complete dissociation of K₂SO₄ in dilute aqueous solution is:",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctOptionIndex": 2,
+        "explanation": "K₂SO₄ dissociates into 2 K⁺ ions and 1 SO₄²⁻ ion: K₂SO₄ -> 2K⁺ + SO₄²⁻. Total ions produced per formula unit n = 2 + 1 = 3. For complete dissociation (α = 1), i = 1 + (3 - 1)(1) = 3.",
+        "hint": "Count total potassium and sulfate ions released per formula unit.",
+        "difficulty": "easy",
+        "questionType": "conceptual"
+      }
+    ]
+  },
+  "practice_papers": [
+    {
+      "id": "paper_c10_sci_1",
+      "classLevel": "class_10",
+      "subjectId": "c10_science",
+      "subjectName": "Science",
+      "title": "Class 10 Science Board Model Paper - Term Prep",
+      "yearOrPattern": "CBSE Pattern 2025-2026",
+      "durationMinutes": 180,
+      "totalMarks": 80,
+      "instructions": [
+        "This question paper consists of 39 questions in 5 sections.",
+        "Section A consists of 20 objective type questions carrying 1 mark each.",
+        "Section B consists of 6 Very Short questions carrying 02 marks each.",
+        "Section C consists of 7 Short Answer type questions carrying 03 marks each.",
+        "Section D consists of 3 Long Answer type questions carrying 05 marks each.",
+        "Section E consists of 3 source-based/case-based units of assessment of 04 marks each."
+      ],
+      "questions": [
+        {
+          "id": "pq_c10_1",
+          "questionNumber": 1,
+          "sectionType": "section_a_mcq",
+          "questionText": "An aqueous solution turns red litmus solution blue. Excess addition of which of the following solution would reverse the change?",
+          "marks": 1,
+          "mcqOptions": [
+            "Baking powder",
+            "Lime",
+            "Ammonium hydroxide solution",
+            "Hydrochloric acid"
+          ],
+          "correctMcqOptionIndex": 3,
+          "modelAnswer": "Hydrochloric acid (Option D). Red litmus turns blue in basic solutions. To reverse the color back to red, an excess of an acid like hydrochloric acid (HCl) must be added to neutralize the base and make the solution acidic.",
+          "markingScheme": [
+            "1 Mark for correct option (d) Hydrochloric acid with reason."
+          ],
+          "keyConceptsTested": "Acids, Bases and Salts - Litmus Indicators"
+        },
+        {
+          "id": "pq_c10_2",
+          "questionNumber": 2,
+          "sectionType": "section_a_mcq",
+          "questionText": "When crystals of lead nitrate are heated strongly in a dry test tube:",
+          "marks": 1,
+          "mcqOptions": [
+            "Crystals immediately melt",
+            "A brown residue is left",
+            "White fumes appear in the tube",
+            "Brown fumes of nitrogen dioxide (NO₂) are evolved"
+          ],
+          "correctMcqOptionIndex": 3,
+          "modelAnswer": "Option D. Thermal decomposition of lead nitrate: 2Pb(NO₃)₂ (s) -> 2PbO (s) + 4NO₂ (g) + O₂ (g). PbO is a yellow residue and NO₂ appears as characteristic brown pungent fumes.",
+          "markingScheme": [
+            "1 Mark for identifying NO₂ brown gas evolution."
+          ],
+          "keyConceptsTested": "Chemical Reactions - Thermal Decomposition"
+        },
+        {
+          "id": "pq_c10_3",
+          "questionNumber": 21,
+          "sectionType": "section_b_short",
+          "questionText": "Why does the cord of an electric heater not glow while the heating element does?",
+          "marks": 2,
+          "modelAnswer": "The cord (connecting wire) of an electric heater is made of copper, which has very low electrical resistance. In contrast, the heating element is made of an alloy such as nichrome, which has very high resistivity.\n\nAccording to Joule's law of heating (H = I²·R·t), for the same current flowing through both connected in series, the heat generated is directly proportional to resistance (H ∝ R). Since the resistance of nichrome is very high, it becomes red hot and glows, while the cord produces negligible heat and remains cool.",
+          "markingScheme": [
+            "1 Mark for stating difference in resistance (copper low vs nichrome high).",
+            "1 Mark for referencing Joule's law of heating H = I²Rt."
+          ],
+          "keyConceptsTested": "Electricity - Joule's Law of Heating & Resistivity",
+          "mcqOptions": null,
+          "correctMcqOptionIndex": null
+        },
+        {
+          "id": "pq_c10_4",
+          "questionNumber": 27,
+          "sectionType": "section_c_long",
+          "questionText": "State Ohm's Law. Draw a labeled schematic diagram of the circuit used to verify it. What does the slope of the V-I graph represent?",
+          "marks": 3,
+          "modelAnswer": "Ohm's Law: At a constant temperature, the current flowing through a metallic conductor is directly proportional to the potential difference across its ends (V ∝ I => V = IR).\n\nCircuit components: A cell/battery, a plug key, an ammeter in series, a known resistance wire R, a voltmeter connected in parallel across R, and a rheostat for varying current.\n\nGraph & Slope: The V-I graph is a straight line passing through the origin. The slope of the V versus I graph (ΔV / ΔI) represents the resistance (R) of the conductor. (Note: if plotted as I vs V, slope = 1/R).",
+          "markingScheme": [
+            "1 Mark for correct statement of Ohm's law with condition (constant temp).",
+            "1 Mark for neat circuit diagram with ammeter in series & voltmeter in parallel.",
+            "1 Mark for identifying slope of V-I graph as Resistance R."
+          ],
+          "keyConceptsTested": "Electricity - Ohm's Law & Verification Circuit",
+          "mcqOptions": null,
+          "correctMcqOptionIndex": null
+        },
+        {
+          "id": "pq_c10_5",
+          "questionNumber": 35,
+          "sectionType": "section_d_case_study",
+          "questionText": "Case Study: An optical device X produces an image on a screen placed at a distance of 40 cm when an object is placed at 40 cm in front of it. (i) Identify device X. (ii) Find its focal length. (iii) What will be the nature of image if the object is shifted to 20 cm in front of the device?",
+          "marks": 4,
+          "modelAnswer": "(i) Since the image is formed on a screen, it is a real image. For a device with object and image both at 40 cm, device X is a Convex Lens (or Concave Mirror; in transmission/screen it is a Convex Lens).\n\n(ii) Here u = -40 cm and v = +40 cm. Since |u| = |v|, the object is at 2F. Thus 2f = 40 cm => focal length f = +20 cm.\n\n(iii) If object is shifted to u = -20 cm, it is placed at the principal focus (f = 20 cm). Therefore, the image will be formed at infinity, and will be real, inverted, and highly magnified.",
+          "markingScheme": [
+            "1 Mark for identifying Convex Lens.",
+            "1.5 Marks for calculating focal length f = +20 cm using lens formula or 2F position.",
+            "1.5 Marks for stating image position at infinity, real, inverted, highly magnified."
+          ],
+          "keyConceptsTested": "Light - Lens Formula & Image Formation",
+          "mcqOptions": null,
+          "correctMcqOptionIndex": null
+        }
+      ]
+    },
+    {
+      "id": "paper_c12_phy_1",
+      "classLevel": "class_12",
+      "subjectId": "c12_physics",
+      "subjectName": "Physics",
+      "title": "Class 12 Physics CBSE All-India Mock Paper",
+      "yearOrPattern": "CBSE Core Curriculum 2025",
+      "durationMinutes": 180,
+      "totalMarks": 70,
+      "instructions": [
+        "There are 33 questions in all. All questions are compulsory.",
+        "Section A has 16 questions (12 MCQs and 4 Assertion-Reasoning) of 1 mark each.",
+        "Section B has 5 questions of 2 marks each.",
+        "Section C has 7 questions of 3 marks each.",
+        "Section D has 2 case-based questions of 4 marks each.",
+        "Section E has 3 long questions of 5 marks each."
+      ],
+      "questions": [
+        {
+          "id": "pq_c12_1",
+          "questionNumber": 1,
+          "sectionType": "section_a_mcq",
+          "questionText": "An electric dipole of moment p is placed in an electric field E. The torque τ acting on it is given by:",
+          "marks": 1,
+          "mcqOptions": [
+            "p · E",
+            "p × E",
+            "E × p",
+            "p / E"
+          ],
+          "correctMcqOptionIndex": 1,
+          "modelAnswer": "Option B: τ = p × E. The torque tends to align the dipole with the direction of the electric field.",
+          "markingScheme": [
+            "1 Mark for selecting Option B (p × E)."
+          ],
+          "keyConceptsTested": "Electrostatics - Dipole Torque"
+        },
+        {
+          "id": "pq_c12_2",
+          "questionNumber": 2,
+          "sectionType": "section_b_short",
+          "questionText": "State Gauss's Law in electrostatics. What is the electric flux through a cube of side 'a' if a charge q is placed at one of its corners?",
+          "marks": 2,
+          "modelAnswer": "Gauss's Law: The total electric flux through any closed Gaussian surface in vacuum is equal to 1/ε₀ times the total charge enclosed within it: ∮ E·dA = q_enclosed / ε₀.\n\nFlux through cube when charge is at a corner: A charge at a corner is shared equally among 8 identical cubes sharing that common vertex. Hence, the flux passing through one complete cube is Φ = q / (8ε₀).",
+          "markingScheme": [
+            "1 Mark for stating Gauss's law with formula.",
+            "1 Mark for calculating flux through corner cube as q / (8ε₀)."
+          ],
+          "keyConceptsTested": "Gauss's Law - Symmetry & Corner Flux",
+          "mcqOptions": null,
+          "correctMcqOptionIndex": null
+        },
+        {
+          "id": "pq_c12_3",
+          "questionNumber": 18,
+          "sectionType": "section_c_long",
+          "questionText": "Derive an expression for the capacitance of a parallel plate capacitor with air between the plates. How does the capacitance change if a dielectric slab of dielectric constant K completely fills the space?",
+          "marks": 3,
+          "modelAnswer": "Consider two parallel plates of area A separated by distance d with surface charge densities ±σ (where σ = Q/A).\n1. Electric field between plates E₀ = σ / ε₀ = Q / (ε₀ A).\n2. Potential difference V = E₀ · d = (Q · d) / (ε₀ A).\n3. Capacitance C₀ = Q / V = Q / [(Q d) / (ε₀ A)] = ε₀ A / d.\n\nWhen a dielectric slab of constant K completely fills the gap, the electric field is reduced to E = E₀ / K, so V = V₀ / K. Hence, the new capacitance C = Q / V = K · (Q / V₀) = K · C₀. The capacitance increases by a factor of K.",
+          "markingScheme": [
+            "1.5 Marks for step-by-step derivation of C₀ = ε₀ A / d.",
+            "1.5 Marks for proving C = K·C₀ with dielectric reasoning."
+          ],
+          "keyConceptsTested": "Capacitance - Parallel Plate & Dielectrics",
+          "mcqOptions": null,
+          "correctMcqOptionIndex": null
+        },
+        {
+          "id": "pq_c12_4",
+          "questionNumber": 31,
+          "sectionType": "section_d_case_study",
+          "questionText": "Section D: A prism of refractive index n and refracting angle A = 60° produces a minimum deviation of Dm = 30°. (a) Find the refractive index of the prism material. (b) Find the angle of incidence at minimum deviation.",
+          "marks": 4,
+          "modelAnswer": "(a) Prism formula: n = sin[(A + Dm)/2] / sin(A/2).\nSubstitute A = 60° and Dm = 30°:\nn = sin[(60° + 30°)/2] / sin(60°/2) = sin(45°) / sin(30°) = (1/√2) / (1/2) = 2 / √2 = √2 ≈ 1.414.\n\n(b) At minimum deviation, i = (A + Dm) / 2 = (60° + 30°) / 2 = 90° / 2 = 45°. Therefore, angle of incidence i = 45°.",
+          "markingScheme": [
+            "2 Marks for prism formula substitution and getting n = √2 (1.414).",
+            "2 Marks for calculating angle of incidence i = 45°."
+          ],
+          "keyConceptsTested": "Ray Optics - Prism Minimum Deviation Formula",
+          "mcqOptions": null,
+          "correctMcqOptionIndex": null
+        }
+      ]
+    },
+    {
+      "id": "paper_c11_phy_1",
+      "classLevel": "class_11",
+      "subjectId": "c11_physics",
+      "subjectName": "Physics",
+      "title": "Class 11 Physics Annual Examination Model Paper",
+      "yearOrPattern": "Annual Exam Pattern",
+      "durationMinutes": 180,
+      "totalMarks": 70,
+      "instructions": [
+        "All questions are compulsory.",
+        "Draw neat diagrams and show step-by-step working.",
+        "Use standard SI units throughout."
+      ],
+      "questions": [
+        {
+          "id": "pq_c11_1",
+          "questionNumber": 1,
+          "sectionType": "section_a_mcq",
+          "questionText": "The work done by a conservative force along a closed path is always:",
+          "marks": 1,
+          "mcqOptions": [
+            "Positive",
+            "Negative",
+            "Zero",
+            "Dependent on the path taken"
+          ],
+          "correctMcqOptionIndex": 2,
+          "modelAnswer": "Zero. By definition, a conservative force (such as gravity or electrostatic force) has the property that the total work done in taking a particle around any closed loop is identically zero: ∮ F·dr = 0.",
+          "markingScheme": [
+            "1 Mark for stating Zero."
+          ],
+          "keyConceptsTested": "Work Energy Power - Conservative Forces"
+        },
+        {
+          "id": "pq_c11_2",
+          "questionNumber": 12,
+          "sectionType": "section_b_short",
+          "questionText": "State the Work-Energy Theorem for a variable force.",
+          "marks": 2,
+          "modelAnswer": "Work-Energy Theorem: The work done by the net force acting on a body is equal to the change in its kinetic energy: W = ΔK = Kf - Ki = 1/2 m v² - 1/2 m u².\nProof for variable force: W = ∫ F dx = ∫ m (dv/dt) dx = ∫ m v dv = m [v²/2]_u^v = 1/2 m v² - 1/2 m u² = ΔK.",
+          "markingScheme": [
+            "1 Mark for stating statement W = ΔK.",
+            "1 Mark for brief integral proof ∫ m v dv."
+          ],
+          "keyConceptsTested": "Work-Energy Theorem",
+          "mcqOptions": null,
+          "correctMcqOptionIndex": null
+        }
+      ]
+    }
+  ]
+}
