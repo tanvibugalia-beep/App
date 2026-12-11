@@ -112,6 +112,67 @@ def _ensure_eduprep_running(wait_seconds: float = 4.0) -> bool:
         time.sleep(0.2)
     return _is_port_open("127.0.0.1", EDUPREP_PORT)
 
+CONNECT_PORT = int(os.environ.get("CONNECT_PORT", 8002))
+_connect_proc = None
+_connect_mounted = False
+
+def _find_connect_dir() -> Optional[str]:
+    candidates = [
+        os.path.join(BASE_DIR, "Daksh_Connect_App"),
+        os.path.join(BASE_DIR, "daksh_connect"),
+        os.path.join(os.path.dirname(BASE_DIR), "Daksh_Connect_App"),
+        r"C:\Users\Admin\Downloads\My build\GitHub_Ready\Daksh_Connect_App",
+        r"e:\Voice app",
+    ]
+    for path in candidates:
+        if os.path.isdir(path) and (
+            os.path.isfile(os.path.join(path, "connect_app.py"))
+            or os.path.isfile(os.path.join(path, "server.js"))
+        ):
+            return path
+    return None
+
+def _try_load_connect_asgi():
+    connect_dir = _find_connect_dir()
+    if not connect_dir or not os.path.isfile(os.path.join(connect_dir, "connect_app.py")):
+        return None
+    try:
+        if connect_dir not in sys.path:
+            sys.path.append(connect_dir)
+        from connect_app import app as connect_subapp
+        return connect_subapp
+    except Exception as e:
+        print(f"[Daksh Connect] Could not mount in-process subapp from {connect_dir}: {e}")
+        return None
+
+def _ensure_connect_running(wait_seconds: float = 4.0) -> bool:
+    global _connect_proc
+    if _is_port_open("127.0.0.1", CONNECT_PORT):
+        return True
+    connect_dir = _find_connect_dir()
+    if not connect_dir or not os.path.isfile(os.path.join(connect_dir, "server.js")):
+        return False
+    import subprocess, time, shutil
+    node_exe = shutil.which("node")
+    if not node_exe:
+        return False
+    env = os.environ.copy()
+    env["PORT"] = str(CONNECT_PORT)
+    if _connect_proc is None or _connect_proc.poll() is not None:
+        _connect_proc = subprocess.Popen(
+            [node_exe, "server.js"],
+            cwd=connect_dir,
+            env=env,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+    deadline = time.time() + wait_seconds
+    while time.time() < deadline:
+        if _is_port_open("127.0.0.1", CONNECT_PORT):
+            return True
+        time.sleep(0.2)
+    return _is_port_open("127.0.0.1", CONNECT_PORT)
+
 # ----------------- DATA MODELS -----------------
 
 class FetchUrlRequest(BaseModel):
@@ -373,6 +434,47 @@ if _eduprep_subapp is not None:
         return RedirectResponse(url="/eduprep/")
     app.mount("/eduprep", _eduprep_subapp)
     _eduprep_mounted = True
+
+@app.get("/api/connect-status")
+def api_connect_status():
+    if _connect_mounted:
+        return {
+            "running": True,
+            "mounted": True,
+            "url": "/connect/",
+            "dir": _find_connect_dir(),
+        }
+    return {
+        "running": _is_port_open("127.0.0.1", CONNECT_PORT),
+        "mounted": False,
+        "url": f"http://127.0.0.1:{CONNECT_PORT}",
+        "dir": _find_connect_dir(),
+    }
+
+@app.post("/api/launch-connect")
+def api_launch_connect():
+    if _connect_mounted:
+        return {
+            "ok": True,
+            "mounted": True,
+            "url": "/connect/",
+            "dir": _find_connect_dir(),
+        }
+    ok = _ensure_connect_running(wait_seconds=4.0)
+    return {
+        "ok": ok,
+        "mounted": False,
+        "url": f"http://127.0.0.1:{CONNECT_PORT}",
+        "dir": _find_connect_dir(),
+    }
+
+_connect_subapp = _try_load_connect_asgi()
+if _connect_subapp is not None:
+    @app.get("/connect")
+    def redirect_connect_slash():
+        return RedirectResponse(url="/connect/")
+    app.mount("/connect", _connect_subapp)
+    _connect_mounted = True
 
 @app.get("/logo.jpg")
 def get_logo():

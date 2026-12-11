@@ -243,6 +243,16 @@ onAuthStateChanged(auth, user => {
       chatScreen.classList.add('hidden');
       chatScreen.style.display = 'none';
     }
+    const eduprepScreen = document.getElementById('eduprepScreen');
+    if (eduprepScreen) {
+      eduprepScreen.classList.add('hidden');
+      eduprepScreen.style.display = 'none';
+    }
+    const connectScreen = document.getElementById('connectScreen');
+    if (connectScreen) {
+      connectScreen.classList.add('hidden');
+      connectScreen.style.display = 'none';
+    }
     homeScreen.classList.add('hidden');
     loginScreen.classList.remove('hidden');
   }
@@ -343,9 +353,9 @@ document.getElementById('changePassword').addEventListener('click', async () => 
 const descriptions = {
   'AI Chat': 'A dedicated chat interface for asking questions, brainstorming, writing, and exploring ideas. The AI backend can be connected in the next development step.',
   'EduPer with Daksh': 'A focused study companion for chapter notes, concept explanations, practice questions, revision plans, and exam preparation.',
-  'Commanding Studio': 'A developer workspace concept for Python, code editing, terminal tools, and project building. A real code editor and safe execution environment still need to be integrated.'
+  'Daksh Connect': 'Private username-based friend chat, live online presence, and WebRTC voice and video calling.'
 };
-const symbols = {'AI Chat':'✳','EduPer with Daksh':'⌁','Commanding Studio':'⌘'};
+const symbols = {'AI Chat':'✳','EduPer with Daksh':'⌁','Daksh Connect':'☎'};
 document.querySelectorAll('.app-card').forEach(card => card.addEventListener('click', async () => {
   const app = card.dataset.app;
   if (app === 'AI Chat') {
@@ -359,7 +369,12 @@ document.querySelectorAll('.app-card').forEach(card => card.addEventListener('cl
     return;
   }
 
-  // 3. Coding Workspace: Info modal (will be added next)
+  if (app === 'Daksh Connect') {
+    await openConnectApp();
+    return;
+  }
+
+  // Fallback info modal
   document.getElementById('modalTitle').textContent = app;
   document.getElementById('modalDescription').textContent = descriptions[app] || '';
   document.getElementById('modalSymbol').textContent = symbols[app] || '✦';
@@ -452,6 +467,11 @@ function returnToDashboard() {
   if (eduprepScreen) {
     eduprepScreen.classList.add('hidden');
     eduprepScreen.style.display = 'none';
+  }
+  const connectScreen = document.getElementById('connectScreen');
+  if (connectScreen) {
+    connectScreen.classList.add('hidden');
+    connectScreen.style.display = 'none';
   }
   const homeScreen = document.getElementById('homeScreen');
   if (homeScreen) {
@@ -546,6 +566,82 @@ function reloadEduPrepFrame() {
   }
 }
 
+async function openConnectApp() {
+  const home = document.getElementById('homeScreen');
+  if (home) {
+    home.classList.add('hidden');
+    home.style.display = 'none';
+  }
+  const login = document.getElementById('loginScreen');
+  if (login) {
+    login.classList.add('hidden');
+    login.style.display = 'none';
+  }
+
+  const connectScreen = document.getElementById('connectScreen');
+  const frame = document.getElementById('connectFrame');
+  const offlineNotice = document.getElementById('connectOfflineNotice');
+  const statusText = document.getElementById('connectStatusText');
+  const extLink = document.getElementById('connectExternalLink');
+
+  if (connectScreen) {
+    connectScreen.classList.remove('hidden');
+    connectScreen.style.display = 'flex';
+  }
+  if (offlineNotice) offlineNotice.classList.add('hidden');
+  if (frame) frame.classList.remove('hidden');
+  if (statusText) statusText.textContent = 'Starting Daksh Connect...';
+
+  const host = window.location.hostname === 'localhost' ? 'localhost' : '127.0.0.1';
+  let baseUrl = `http://${host}:8002`;
+  let launchedOk = false;
+
+  try {
+    const res = await fetch('/api/launch-connect', { method: 'POST' });
+    if (res.ok) {
+      const data = await res.json();
+      if (data.url) {
+        baseUrl = data.url.startsWith('/')
+          ? `${window.location.origin}${data.url}`
+          : data.url.replace('127.0.0.1', host);
+      }
+      launchedOk = !!data.ok;
+    }
+  } catch (e) {}
+
+  if (!launchedOk) {
+    try {
+      const ping = await fetch(`${baseUrl}/health`, { mode: 'cors' });
+      launchedOk = ping.ok;
+    } catch (e) {}
+  }
+
+  const cleanBase = baseUrl.endsWith('/') ? baseUrl : `${baseUrl}/`;
+  if (extLink) extLink.href = cleanBase;
+
+  if (launchedOk) {
+    if (statusText) statusText.textContent = 'Connected · Live';
+    if (frame) frame.src = cleanBase;
+  } else {
+    if (statusText) statusText.textContent = 'Server offline';
+    if (frame) frame.classList.add('hidden');
+    if (offlineNotice) offlineNotice.classList.remove('hidden');
+  }
+}
+
+function returnToDashboardFromConnect() {
+  returnToDashboard();
+}
+
+function reloadConnectFrame() {
+  const frame = document.getElementById('connectFrame');
+  if (frame && frame.src) {
+    frame.src = frame.src;
+  } else {
+    openConnectApp();
+  }
+}
+
 function syncUserToChat(user) {
   if (!user) return;
   const name = user.displayName || user.email?.split('@')[0] || 'Daksh Bugalia';
@@ -606,6 +702,9 @@ window.openAIChatApp = openAIChatApp;
 window.openEduPrepApp = openEduPrepApp;
 window.returnToDashboardFromEduPrep = returnToDashboardFromEduPrep;
 window.reloadEduPrepFrame = reloadEduPrepFrame;
+window.openConnectApp = openConnectApp;
+window.returnToDashboardFromConnect = returnToDashboardFromConnect;
+window.reloadConnectFrame = reloadConnectFrame;
 window.returnToDashboard = returnToDashboard;
 window.syncUserToChat = syncUserToChat;
 
