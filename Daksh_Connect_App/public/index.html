@@ -166,7 +166,7 @@ html[data-theme="light"] .hero{color:#fff}
 .hero-title span{color:#d8b4fe}
 .hero-sub{font-size:13px;color:#d8ccf7;margin:3px 0 0}
 .hero-quote{font-style:italic;font-size:14px;color:#e9d5ff;opacity:.92}
-.hero-bar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:9px;margin-top:18px}
+.hero-bar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:18px}
 .feat-tile{
   background:rgba(255,255,255,.07);border:1px solid rgba(192,132,252,.25);border-radius:14px;
   padding:11px 8px;text-align:center;color:#f3e8ff;font-size:11px;font-weight:650;
@@ -424,16 +424,11 @@ html[data-theme="light"] .hero{color:#fff}
 
     <nav class="nav-menu" id="navMenu">
       <button class="nav-btn active" data-view="home"><span class="nav-ico">🏠</span><span>Home</span></button>
-      <button class="nav-btn" data-view="calls"><span class="nav-ico">📞</span><span>Calls</span></button>
-      <button class="nav-btn" data-view="video"><span class="nav-ico">📹</span><span>Video Calls</span></button>
       <button class="nav-btn" data-view="groupcalls"><span class="nav-ico">🎙</span><span>Group Calls</span></button>
       <button class="nav-btn" data-view="chats"><span class="nav-ico">💬</span><span>Chats</span><span id="navChatBadge" class="badge" hidden>0</span></button>
       <button class="nav-btn" data-view="contacts"><span class="nav-ico">👤</span><span>Contacts</span><span id="navReqBadge" class="badge purple" hidden>0</span></button>
       <button class="nav-btn" data-view="groups"><span class="nav-ico">👥</span><span>Groups</span></button>
       <button class="nav-btn" data-view="settings"><span class="nav-ico">⚙</span><span>Settings</span></button>
-      <button class="nav-btn" data-view="premium"><span class="nav-ico">👑</span><span>Premium</span></button>
-      <button class="nav-btn" data-view="help"><span class="nav-ico">❓</span><span>Help &amp; Support</span></button>
-      <button class="nav-btn" data-view="about"><span class="nav-ico">ℹ</span><span>About</span></button>
     </nav>
 
     <div class="side-bottom">
@@ -781,9 +776,6 @@ function renderHome(ws){
       <button class="feat-tile" data-go="video"><span>📹</span><span>Video Calls</span></button>
       <button class="feat-tile" data-go="groupcalls"><span>👥</span><span>Group Calls</span></button>
       <button class="feat-tile" data-go="chats"><span>💬</span><span>Instant Messaging</span></button>
-      <button class="feat-tile" data-go="about"><span>🛡️</span><span>Secure &amp; Private</span></button>
-      <button class="feat-tile" data-go="help"><span>💻</span><span>Android + Win + Web</span></button>
-      <button class="feat-tile feat-dl" id="heroDownloadBtn"><span>⬇</span><span>Download App</span></button>
     </div>
   </section>
 
@@ -810,10 +802,21 @@ function renderHome(ws){
       </div>
     </div>
 
-    <div class="card call-hero-card">
-      <div class="phone-orb">📞</div>
-      <h3>Start a Call</h3>
-      <p>Call your friends, family, or groups anytime!</p>
+    <div class="card" style="justify-content:space-between;gap:12px;">
+      <div>
+        <div class="card-head" style="margin-bottom:10px;">
+          <h3 class="card-title">🧩 Quick Tools</h3>
+          <button class="see-all" data-go="chats">Open Chat →</button>
+        </div>
+        <div class="quick-grid">
+          <button class="qtool" id="qtScreen"><i>🖥</i><span>Screen Share</span></button>
+          <button class="qtool" id="qtFile"><i>📎</i><span>File Share</span></button>
+          <button class="qtool" id="qtVoice"><i>🎙</i><span>Voice Notes</span></button>
+          <button class="qtool" id="qtEmoji"><i>😊</i><span>Emoji</span></button>
+          <button class="qtool" id="qtStickers"><i>⭐</i><span>Stickers</span></button>
+          <button class="qtool" data-go="contacts"><i>👥</i><span>Suggestions</span></button>
+        </div>
+      </div>
       <div class="call-btn-row">
         <button class="btn-neon" id="homeVoiceBtn">📞 Voice Call</button>
         <button class="btn-ghost" id="homeVideoBtn">📹 Video Call</button>
@@ -835,21 +838,6 @@ function renderHome(ws){
         <div><div class="stat-num">${me.messageCount||0}</div><div class="stat-lbl">Messages</div></div>
       </div>
       <button class="btn-ghost" data-go="settings" style="width:100%;">✏ Edit Profile</button>
-    </div>
-  </section>
-
-  <section class="card" style="margin-bottom:14px;">
-    <div class="card-head">
-      <h3 class="card-title">🧩 Quick Tools</h3>
-      <button class="see-all" data-go="chats">Open Chat →</button>
-    </div>
-    <div class="quick-grid" style="grid-template-columns:repeat(6,minmax(0,1fr));">
-      <button class="qtool" id="qtScreen"><i>🖥</i><span>Screen Share</span></button>
-      <button class="qtool" id="qtFile"><i>📎</i><span>File Share</span></button>
-      <button class="qtool" id="qtVoice"><i>🎙</i><span>Voice Notes</span></button>
-      <button class="qtool" id="qtEmoji"><i>😊</i><span>Emoji</span></button>
-      <button class="qtool" id="qtStickers"><i>⭐</i><span>Stickers</span></button>
-      <button class="qtool" data-go="contacts"><i>👥</i><span>Suggestions</span></button>
     </div>
   </section>
 
@@ -925,10 +913,6 @@ function renderHome(ws){
   $('#qtVoice').onclick=()=>{setView('chats');setTimeout(()=>$('#voiceNoteBtn')?.click(),120)};
   $('#qtEmoji').onclick=()=>{setView('chats');setTimeout(()=>togglePicker('emoji'),120)};
   $('#qtStickers').onclick=()=>{setView('chats');setTimeout(()=>togglePicker('sticker'),120)};
-  $('#heroDownloadBtn').onclick=async()=>{
-    if(deferredInstall){deferredInstall.prompt();deferredInstall=null}
-    else toast('Tip: Click browser "Install App" icon or use Open Tab ↗ to install on PC/Android.');
-  };
 }
 
 /* ---------------- CHATS VIEW (1-on-1 & GROUPS) ---------------- */
